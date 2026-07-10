@@ -1,0 +1,118 @@
+name,category,phone,email,website,addr,opening_hours,lat,lon,osm_id,score,tier
+Little Alley,restaurant,+1-646-998-3976,littlealleynyc@gmail.com,https://www.littlealley.nyc,"550, 3rd Avenue, New York, 10016","Mo-Th 11:30-15:00,17:00-22:00; Fr-Sa 11:30-15:00,17:00-22:30; Su 11:30-15:00,17:00-22:00",40.7473845,-73.9771526,node/419359995,100,A
+Garden Café,restaurant,+1-212-544-9480,info@gardencafeny.com,https://gardencafeny.com/,"4961, Broadway","Mo-Fr 11:00-23:00; Sa, Su 12:00-23:00",40.8681188,-73.9204207,node/566316071,100,A
+Hard Rock Cafe,restaurant,+1 212-343-3355,new_york_social@hardrock.com,https://www.hardrockcafe.com/location/new-york/,"1501, Broadway, New York, 10036",,40.756994,-73.9865512,node/643414350,100,A
+Tick Tock Diner,restaurant,+1 212-268-8444,info@ticktockdinerny.com,https://www.ticktockdinerny.com,"481, 8th Avenue, 10001","We-Su 00:00-00:00; Mo, Tu 06:00-22:00",40.7524435,-73.9935503,node/663104998,100,A
+Leland,restaurant,+1-646-470-7008,welcome@lelandbrooklyn.com,https://www.lelandbrooklyn.com/,"755, Dean Street, Brooklyn, 11238",,40.6797196,-73.9651937,node/1177268453,100,A
+The Hamilon Inn,restaurant,+1 201-839-5818,hamiltoninnjc@gmail.com,https://www.hamiltoninnjc.com/,"708, Jersey Avenue, 07302",Mo-Th 11:30-22:00; Fr 11:30-23:00; Sa 10:00-23:00; Su 10:00-22:00,40.7289956,-74.0446947,node/1235026335,100,A
+Carnegie Diner & Cafe,restaurant,+1-212-664-1001,Hello@CarnegieDiner.com,https://www.carnegiediner.com/location/carnegie-diner-central-park/,"205, West 57th Street, New York, 10019",Su-Th 07:00-00:00; Fr-Sa 07:00-01:00,40.765737,-73.9801162,node/1383955759,100,A
+Pera,restaurant,+1 212-878-6301,pera@peranyc.com,https://www.peranyc.com/,"303, Madison Avenue, 10017",Mo-Fr 11:30-22:30; Sa 17:00-22:00; Su 17:00-21:00,40.7523353,-73.9793753,node/1427212491,100,A
+The Fox,restaurant,+1-212-500-6175,info@thefoxharlem.com,https://thefoxharlem.com/,"2224, Frederick Douglass Boulevard, New York, 10026",Mo-Th 12:00-24:00; Fr 12:00-02:00; Sa 10:30-02:00; Su 10:30-24:00,40.8068012,-73.9534135,node/1667402832,100,A
+Court Street,restaurant,+1-201-795-4515,,https://www.courtstreet.com/,"61, 6th Street, Hoboken","Mo-Sa 16:30-23:00; Su 11:00-15:00,16:30-22:00",40.7433179,-74.0285824,node/305499273,80,A
+Pedro's,restaurant,+1-718-797-2851,,https://pedrosbrooklyn.com,"73, Jay Street, Brooklyn, 11201","Mo-We 12:00-22:00, Th-Sa 12:00-24:00, Su 12:00-22:00",40.7025302,-73.9865515,node/380044344,80,A
+Trudy's Ice Cream,restaurant,+1-646-649-3612,,https://trudysicecream.com,"975, Columbus Avenue, New York, 10025",Mo-Fr 12:00-21:00; Sa-Su 11:00-21:00,40.8003773,-73.9618056,node/410235438,80,A
+Angelina's,restaurant,+1 718 227-2900,,https://www.angelinasristorante.com/,"399, Ellis Street, Staten Island, 10312",,40.5134027,-74.2513558,node/411504676,80,A
+Talay Thai Restaurant,restaurant,+1 716-599-1365,,https://talay.restaurant,"154, Stuyvesant Place",11:00-09:30,40.6424804,-74.0766747,node/418524116,80,A
+Mikado,restaurant,+1-212-381-1388,,https://newmikadonyc.com/,"177, Atlantic Avenue, Brooklyn, 11201","Mo-Th 10:30-15:30,17:00-22:00; Fr 10:30-23:00; Sa 12:00-23:00; Su 12:00-22:00",40.6902604,-73.9938187,node/419361808,80,A
+Nha Trang One,restaurant,+1-212-233-5948,,https://nhatrangnyc.net/,"87, Baxter Street, New York, 10013","Su, We 11:00-20:30; Tu, Th 11:00-21:00; Fr-Sa 11:00-21:30",40.7167899,-73.9996711,node/419367357,80,A
+Zum Stammtisch,restaurant,+1 718 386-3014,,https://zumstammtisch.com/,"69-46, Myrtle Avenue, Glendale, 11385",,40.7018175,-73.8811268,node/460482199,80,A
+The Inwood Farm,restaurant,+1-212-942-7451,,https://www.theinwoodfarm.com/,"600, West 218th Street, New York, 10034",Mo-Fr 07:00-22:30; Sa 07:00-23:00; Su 08:00-22:00,40.8727992,-73.918421,node/566313758,80,A
+Le Monde,restaurant,+1 212-531-3939,,https://lemondenyc.com/,"2885, Broadway, New York, 10025",,40.8057782,-73.9658657,node/570912397,80,A
+Sol Et Soleil,restaurant,+1-518-536-3183,,https://soletsoleil.com/,"14, Bushwick Avenue, 11211","Tu-Th 17:00-22:00; Fr-Sa 11:00-15:30, 17:00-22:30; Su 11:00-15:30",40.7143441,-73.9420637,node/617741196,80,A
+Freemans,restaurant,+1-212-420-0012,,https://www.freemansrestaurant.com,"8, Freeman Alley, New York, 10002",Mo-Th 11:00-23:00; Fr 11:00-02:00; Sa 10:00-02:00; Su 10:00-23:00,40.7219891,-73.9924423,node/662433328,80,A
+Aurora,restaurant,+1-718-388-5100,,https://www.aurorabk.com,"70, Grand Street, Brooklyn, 11249","Mo-Th 12:00-23:00, Fr 12:00-23:30, Sa 11:00-23:30, Su 11:00-22:30",40.7156935,-73.9647329,node/662435489,80,A
+The Good Fork,restaurant,+1-718-643-6636,,https://www.goodfork.com/,"391, Van Brunt Street, Brooklyn, 11231",Tu-Fr 16:00-24:00; Sa-Su 12:00-24:00,40.6759784,-74.0142976,node/693891973,80,A
+Blue,restaurant,+1-718-273-7777,,https://www.bluerestaurantnyc.com/,"1115, Richmond Terrace, Staten Island, 10310","Su 12:00-21:00, Mo closed, Tu-Th 12:00-22:00, Fr-Sa 12:00-23:00",40.6453855,-74.1077517,node/702331964,80,A
+Junior's,restaurant,+1 212-302-2000,,https://www.juniorscheesecake.com/blog/restaurants/times-square/,"1515, Broadway, 10019","Mo-Th, Su 06:30-00:00; Fr, Sa 06:30-01:00",40.7582151,-73.9866267,node/763650163,80,A
+Diner,restaurant,+1-718-486-3077,,https://www.dinernyc.com/,"85, Broadway, Brooklyn, 11249","Mo-Th 18:00-24:00; Fr 11:00-24:00; Sa, Su 10:00-24:00",40.7106766,-73.9655977,node/765800358,80,A
+Dannee Thai,restaurant,+1-718-622-4422,,https://www.danneethaibrooklynny.com,"433, DeKalb Avenue","Mo-Su 12:00-16:00,17:00-22:00",40.6904836,-73.960039,node/818239355,80,A
+Ako,restaurant,+1-718-302-2035,,https://akosushi.com/,"205, Bedford Avenue, Brooklyn, 11211",Su-Th 12:00-22:00; Fr-Sa 12:00-23:00,40.7169209,-73.9585388,node/888968071,80,A
+Joe's Pizza,restaurant,+1 212-366-1182,,https://www.joespizzanyc.com/,"7, Carmine Street, New York, 10014","Mo-Th, Su 10:00-04:00; Fr, Sa 10:00-05:00",40.7305467,-74.0020629,node/931799207,80,A
+Lombardi's Pizza,restaurant,+1-212-941-7994,,https://www.firstpizza.com/,"32, Spring Street, New York",Mo-Th 12:00-22:00; Fr-Sa 12:00-24:00; Su 12:00-22:00,40.7215933,-73.9956147,node/1002880708,80,A
+Mộc Mạc,restaurant,+1-516-943-9347,,https://mocmacnyc.com,"79, 2nd Avenue, 10003","Mo-Su 12:00-16:00,18:00-22:00",40.7266326,-73.9893341,node/1112477518,80,A
+Tom's Restaurant,restaurant,+1 212-864-6137,,https://tomsrestaurant.net/,"2880, Broadway, New York, 10025",Mo-Su 07:00-23:00,40.8054509,-73.9654163,node/1119244578,80,A
+The River Café,restaurant,+1 718 522 5200,,https://www.rivercafe.com/,"1, Water Street, Brooklyn, 11201",Mo-Fr 17:30-23:00; Sa-Su 11:30-23:00,40.7037562,-73.994822,node/1227678751,80,A
+Bill's Townhouse,restaurant,+1 212-518-2727,,https://www.billstownhouse.com/,"57, East 54th Street, New York, 10022",Mo-Fr 11:00-23:00; Sa 17:00-22:00,40.7601706,-73.9730036,node/1240483946,80,A
+Leone's Pizzeria,restaurant,+1-718-894-4132,,http://leonespizzeriany.com/,"8402, Cooper Avenue, Glendale, 11385",Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 12:00-21:00,40.7106227,-73.8651011,node/1252974564,80,A
+Shaking Crab,restaurant,+1 929 337 6140,,https://www.shakingcrab.com,"230, 5th Avenue, 11215",Mo-Th 17:00-23:00; Fr 17:00-24:00; Sa 12:00-24:00; Su 12:00-22:00,40.6757312,-73.9810959,node/1272678896,80,A
+Smith & Wollensky,restaurant,+1-212-753-1530,,https://www.smithandwollenskynyc.com/,"797, 3rd Avenue, New York, 10022","Mo-Fr 11:45-14:00, 17:00-23:00; Sa-Su 17:00-23:00",40.7552548,-73.9709515,node/1346386984,80,A
+Tom's Restaurant,restaurant,+1-718-636-9738,,https://tomsbrooklyn.com/,"782, Washington Avenue, 11238",Mo-Fr 08:00-15:00; Sa-Su 08:00-17:00,40.6744702,-73.9633157,node/1347055580,80,A
+Clinton St. Baking Company,restaurant,+1-646-602-6263,,https://clintonstreetbaking.com/,"4, Clinton Street, New York, 10002","Mo-Tu 08:30-15:30; We-Fr 08:30-15:30,17:30-22:00; Sa 08:30-16:00,17:30-22:00; Su 08:30-16:00",40.7211788,-73.9838832,node/1362703566,80,A
+Stromboli Pizza,restaurant,+1 212-673-3691,,https://www.strombolipizzeria.com/,"83, Saint Marks Place, New York, 10003",Mo-Sa 11:00-05:00,40.7277727,-73.985401,node/1379410005,80,A
+Blue Ribbon Sushi Bar & Grill,restaurant,+1-212-397-0404,,https://www.blueribbonsushibarandgrillnyc.com/,"308, West 58th Street, New York, 10019","Su-We 07:00-11:00, 12:00-23:00; Th-Sa 07:00-11:00, 12:00-00:00",40.7675881,-73.9831167,node/1383927735,80,A
+Sushi Damo,restaurant,+1 212-707-8609,,https://sushidamo58.com/,"330, West 58th Street, 10019",Mo-We 12:00-23:00; Th-Sa 12:00-00:00; Su 12:00-22:30,40.7677295,-73.9834926,node/1383928351,80,A
+Brooklyn Diner,restaurant,+1 212-977-1957,,https://www.brooklyndiner.com/location/brooklyn-diner-57st/,"212, West 57th Street, New York, 10019",Mo 07:30-23:00; Tu-Fr 07:30-24:00; Sa 07:00-24:00; Su 07:00-23:00,40.7656073,-73.9808744,node/1383956543,80,A
+Alvin & Friends,restaurant,+1-914-654-6549,,https://www.alvinandfriendsrestaurant.com/,"14, Memorial Highway, New Rochelle, 10801",,40.9089085,-73.7825931,node/1419742050,80,A
+Mama Mezze,restaurant,+1-212-257-6446,,https://www.hillcountrychicken.com/,"1123, Broadway, New York, 10010",11:00-20:00,40.7432333,-73.9892796,node/1428185705,80,A
+Town Hall Deli,restaurant,+1 973-762-4900,,https://townhalldeli.com/,"74, 1st Street, South Orange, 07079",,40.7444918,-74.2583901,node/1503465843,80,A
+Chocolat Restaurant Lounge,restaurant,+1-212-222-4545,,https://chocolatharlem.com/,"2223, Frederick Douglass Boulevard, 10026",Mo-Th 11:00-23:00; Fr-Sa 10:00-23:00; Su 10:00-22:00,40.8069537,-73.9537487,node/1667359770,80,A
+Melba's,restaurant,+1-212-864-7777,,https://www.melbasrestaurant.com,"300, West 114th Street, New York, 10026",Mo-We 11:00-22:00; Th-Su 11:00-23:00,40.8030944,-73.95657,node/1667412535,80,A
+Vinegar Hill House,restaurant,,info@vinegarhillhouse.com,https://www.vinegarhillhouse.com/,"72, Hudson Avenue, Brooklyn, 11201","Mo-Th 17:30-21:30; Fr 17:30-22:00; Sa 10:00-15:00,17:30-22:00; Su 10:00-15:00,17:30-21:30",40.7027578,-73.9812369,node/732372474,75,A
+Sam Sunny,restaurant,+1-212-837-1044,,https://www.samsunnynyc.com,,Mo-Th 12:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-22:00,40.7415576,-73.9784628,node/357620442,70,A
+Moono,restaurant,+1-646-429-8309,,https://www.moononyc.com,,Mo-Su 10:00-22:30,40.7463679,-73.9833563,node/368043718,70,A
+Boutros,restaurant,+1-718-403-0055,,https://boutrosbk.com,,"Mo-Th 17:30-23:30; Fr 17:30-01:00; Sa 11:00-15:30,17:30-01:00; Su 11:00-15:30,17:00-23:30",40.6901687,-73.9934852,node/419359942,70,A
+Bubo,restaurant,+1-212-532-3300,,https://www.bubonyc.com,,"Mo-Th 16:00-01:00, Fr 16:00-02:30, Sa 12:00-01:00, Su 12:00-11:30",40.7460362,-73.9776676,node/419359956,70,A
+The Musket Room,restaurant,+1-212-219-0764,,https://www.musketroom.com,,Tu-Sa 17:00-23:00,40.7239188,-73.9937813,node/419362699,70,A
+Graziella's,restaurant,+1-718-789-5663,,https://www.graziellasmenu.com/,,Mo-We 15:00-23:00; Th-Su 11:00-23:00,40.690471,-73.9694971,node/813645468,70,A
+Osaka,restaurant,+1-718-643-0044,,https://www.osakany.com,,"Mo,We-Su 12:00-15:00, 16:30-22:00",40.6848533,-73.9948629,node/1160379352,70,A
+Marchi's,restaurant,+1-212-679-2494,,https://www.marchirestaurant.com/,,Mo-Sa 17:00-22:00,40.7431603,-73.9775799,node/1293173596,70,A
+Amelia's,restaurant,+1-646-850-0044,,https://www.amelias.nyc,,"Mo-Fr 14:00-24:00, Sa-Su 12:00-02:00",40.7449757,-73.9831065,node/1297282272,70,A
+Balade,restaurant,+1-212 529-6868,,https://www.baladerestaurants.com,,Mo-Fr 17:00-24:00; Sa-Su 11:00-23:00,40.7302946,-73.9831042,node/1493005667,70,A
+Hooters,restaurant,+1-718-454-2800,,,"61-09, 190th Street, Fresh Meadows, 11365",,40.7408217,-73.784295,node/357618253,55,B
+Lake Pavilion,restaurant,+1-718-886-6693,,,"60-15, Main Street",09:00-22:00,40.7426161,-73.8248756,node/502789467,55,B
+Carmine's Pizzeria,restaurant,,,https.//www.carmineapizzeriamenu.com,"358, Graham Avenue, 11211",,40.714968,-73.9443016,node/617740844,55,B
+El Loco Burrito,restaurant,+1 718-388-8215,,,"345, Graham Avenue, 11211",Mo-Sa 11:00-21:00; Su 12:00-21:00,40.7148102,-73.9445968,node/617740846,55,B
+East Met West,restaurant,+1 718-218-7777,,,"752, Metropolitan Avenue, 11211","Mo-Th 11:00-23:00; Fr, Sa 11:00-23:30; Su 11:30-23:00",40.714447,-73.9439212,node/617741150,55,B
+Giovanni,restaurant,,,https://www.giovanniventicinque.com/,"25, East 83rd Street, New York, 10028",,40.779131,-73.960536,node/663354158,55,B
+New Kitchen,restaurant,,,http://newkitchennj.com,"8, Bowden Road, Cedar Grove, 07009",,40.8519579,-74.2290722,node/857949902,55,B
+Momo Sushi,restaurant,,,momosushishack.com,"43, Bogart Street, 11206",,40.7051487,-73.9333751,node/981399335,55,B
+Mezcal's,restaurant,+1-718-783-3276,,,"223, 5th Avenue, 11215",Mo-Th 12:00-22:00; Fr-Sa 12:00-24:00; Su 12:00-22:00,40.6758313,-73.9807001,node/1272678894,55,B
+Four Seasons,restaurant,,,https://www.fourseasonsrestaurant.com/,"99, East 52nd Street, New York, 10152",,40.7580948,-73.9720223,node/1290043792,55,B
+The Breslin,restaurant,+1 212-679-1939,,,"16, West 29th Street, New York, 10001",Mo-Su 07:00-02:00,40.7456818,-73.9881244,node/1383914860,55,B
+Murry Hill Diner,restaurant,,,https://www.murrayhilldiner.com,"222, Lexington Avenue, 10016",Mo-Su 07:00-22:00,40.7459042,-73.9803026,node/1416478552,55,B
+Tony's,restaurant,,,https://www.tonysnyc.com/,"147, West 43rd Street, New York",Su-Th 11:30-22:00; Fr-Sa 11:30-23:00,40.7563915,-73.9854253,node/1487449793,55,B
+Capital Grille at Time-Life,restaurant,,,https://www.thecapitalgrille.com/,"120, West 51st Street, New York, 10020",,40.7607113,-73.9807687,node/1487472478,55,B
+Russian Tea Room,restaurant,,,https://russiantearoomnyc.com/,"150, West 57th Street, New York, 10019",,40.7650339,-73.9793005,node/1497326724,55,B
+Tacolmos,restaurant,+1-929-884-5121,,,"205A, Schenectady Avenue, 11213",Tu-Su 11:30-22:00,40.6719283,-73.9334624,node/1658397652,55,B
+Mi,restaurant,+1-917-388-2679,,,,Mo-Su 11:30-21:00,40.7461325,-73.9775916,node/419367625,45,B
+Tony's Pizza,restaurant,+1-718-384-8669,,,,Mo-Th 10:00-23:00; Fr-Sa 10:00-24:00; Su 10:00-23:00,40.7150542,-73.9446372,node/617740847,45,B
+ammos estiatorio,restaurant,,,https://ammosnewyork.com/,,,40.7542362,-73.977239,node/1427265072,45,B
+Miti Miti,restaurant,,,https://www.mitimitinyc.com,,"Mo-Th 07:00-24:00, Fr 07:00-02:00, Sa 10:00-02:00, Su 10:00-24:00",40.6786532,-73.979114,node/1491769944,45,B
+,restaurant,,,http://www.patisseriedesambassades.com/,"2200, Frederick Douglass Boulevard, New York, 10026",,40.8072019,-73.9535984,node/1667358508,35,C
+Mugs Ale House,restaurant,,,,"125, Bedford Avenue, Brooklyn",,40.7194991,-73.9557619,node/524691386,30,C
+Sarah James,restaurant,,,,"217, Pulaski Street, Brooklyn",,40.6932477,-73.9425684,node/629872702,30,C
+Carbone,restaurant,,,,"331, West 38th Street, New York",,40.7554192,-73.9930152,node/661889865,30,C
+miDmuS,restaurant,,,,"135, North 5th Street",,40.717029,-73.95921,node/888963055,30,C
+John's of Bleecker Street,restaurant,,,,"278, Bleecker Street, New York, 10014",,40.7316098,-74.0033416,node/931799204,30,C
+Hummus Place,restaurant,,,,"71, South 7th Avenue",,40.7322601,-74.0033462,node/999961211,30,C
+Urban Rustic,restaurant,,,,"236, North 12th Street, Brooklyn, 11211",,40.719235,-73.9528162,node/1213707742,30,C
+The Olive Bistro,restaurant,,,,"66, East Main Street, Little Falls, 07424",,40.8793237,-74.2216753,node/1236668356,30,C
+Elite Palace,restaurant,,,,"6902, Garfield Avenue, Queens, 11377",,40.7363704,-73.8954454,node/1348884682,30,C
+USA Brooklyn Delicatessen,restaurant,,,,"200, West 57th Street, New York, 10019",Mo-Su 07:00-20:00,40.7653848,-73.980359,node/1383955419,30,C
+Hoy Wong Restaurant,restaurant,,,,"81, Mott street, New York",,40.7166141,-73.998003,node/1396581104,30,C
+The Heavenly Burger,restaurant,,,,"291, Madison Avenue",,40.7517125,-73.9799108,node/1427499791,30,C
+L'Ecole Restaurant,restaurant,,,,"462, Broadway, New York",,40.7208901,-74.0003925,node/1487407044,30,C
+Buddakan,restaurant,,,,"75, 9th Avenue, New York, 10011",,40.7421638,-74.0048429,node/1487441071,30,C
+Le Parker Meridien Burger,restaurant,,,,"119, 56th Street",,40.7640653,-73.9782577,node/1487569052,30,C
+Market Diner,restaurant,,,,"572, 11th Avenue, New York, 10036",,40.7615758,-73.9973446,node/1568008206,30,C
+The Brass Rail,restaurant,,,,,,40.7385968,-74.0303486,node/296568074,20,C
+Happy Garden Restaurant,restaurant,,,,,,40.7430063,-73.825794,node/502789797,20,C
+Fuji East Restaurant,restaurant,,,,,Mo-Su 11:00-22:00,40.7590731,-73.9522681,node/870315949,20,C
+No1 CHINESE EXPRESS,restaurant,,,,,,40.662365,-74.249618,node/874822078,20,C
+Ristorante Settepani,restaurant,,,,,,40.8043628,-73.9476425,node/883337398,20,C
+Juliette Restaurant,restaurant,,,,,,40.7169692,-73.9591105,node/888955052,20,C
+Rockmeisha Izakaya,restaurant,,,,,,40.7326428,-74.002464,node/896465603,20,C
+Annisa,restaurant,,,,,,40.7326055,-74.0025709,node/896469827,20,C
+La Mexicana,restaurant,,,,,,40.7104365,-74.0997577,node/983308215,20,C
+Cafe Michelena,restaurant,,,,,,40.7422133,-74.0301318,node/1030333137,20,C
+Chili's,restaurant,,,,,,40.8303395,-74.0897169,node/1416071255,20,C
+La Herruda,restaurant,,,,,,40.9078051,-73.7835511,node/1419742051,20,C
+Fratellii Pizzaria,restaurant,,,,,,40.914324,-73.7734231,node/1419742719,20,C
+Fratelli's,restaurant,,,,,,40.9148591,-73.7725433,node/1419742722,20,C
+Spadaro's,restaurant,,,,,,40.9154753,-73.7714275,node/1419743463,20,C
+Red Lobster,restaurant,,,,,,40.7556031,-73.987571,node/1426311638,20,C
+Madison & Vine,restaurant,,,,,,40.75218,-73.9795023,node/1427212436,20,C
+LA Fonda Del Sol,restaurant,,,,,,40.7532708,-73.9773865,node/1427233358,20,C
+The Capital Grille,restaurant,,,,,,40.7538356,-73.9761648,node/1427265083,20,C
+Connolly's,restaurant,,,,,,40.7561557,-73.9776613,node/1428036492,20,C
+Cedric,restaurant,,,,,,40.8061352,-73.9530327,node/1667418892,20,C

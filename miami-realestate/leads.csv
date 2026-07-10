@@ -1,0 +1,15 @@
+name,category,phone,email,website,addr,opening_hours,lat,lon,osm_id,score,tier
+HB Roswell Realty,estate_agent,+1-305-725-0566,,https://www.condoblackbook.com/,"1A-103, North Bayshore Drive, Miami, 33132",,25.7944974,-80.1872553,node/4469360981,80,A
+Treasures On the Bay,estate_agent,+1-305-866-4230,,https://www.treasuresonthebay.com/treasures-on-the-bay-north-bay-village-fl/,"7525, East Treasure Drive, North Bay Village, 33141",Mo-Fr 09:00-19:00; Sa 12:00-17:00,25.8458905,-80.1456761,node/5510008223,80,A
+"Concept International Realty, Inc.",estate_agent,+1-786-329-5690,,https://cirmiami.com/,"55, Southeast 6th Street, Miami, 33131",,25.7684619,-80.1914214,node/5905703435,80,A
+Coast2Coast Land Inc,estate_agent,+1-833-854-1700,,https://goodbyeland.com,"444, Brickell Avenue, Miami, 33131",Mo-Fr 09:00-18:00,25.7691769,-80.190416,node/9821604893,80,A
+Flat Fee Florida Realty,estate_agent,+1-786-295-1410,,https://www.flatfeefloridarealty.com/,"2125, Biscayne Boulevard, Miami, 33137",Mo-Su 09:00-19:00,25.7979524,-80.188602,node/11394328233,80,A
+Prime Land Buyers,estate_agent,+1-786-250-1103,,https://www.primelandbuyers.com/,"777, Brickell Avenue, Miami, 33131",Mo-Fr 09:00-17:00,25.7664775,-80.1900969,node/12545973858,80,A
+Central Commercial Real Estate,estate_agent,,,,"390, Northwest 26th Street, Miami, 33127",,25.8017495,-80.2021738,node/4162191097,30,C
+Berkshire Hathaway HomeServices,estate_agent,,,,"135, San Lorenzo Avenue, Coral Gables, 33146",,25.731893,-80.2577652,node/5305253657,30,C
+Leasing Office - District West Gables,estate_agent,,,,"2001, Ludlam Road, Miami, 33155",Mo-Fr 09:00-18:00; Sa 10:00-17:00,25.751553,-80.3033896,node/6737717565,30,C
+E11EVEN Residences Sales Gallery,estate_agent,,,,"1018, North Miami Avenue, Miami, 33136",,25.7840341,-80.194404,node/11142840421,30,C
+The Brandon Company,estate_agent,,,,,,25.7349305,-80.2880478,node/7390272511,20,C
+924 bird rd coral gable,estate_agent,,,,,,25.7341429,-80.2720295,node/8754037417,20,C
+restaurante,estate_agent,,,,,,25.7478235,-80.3144914,node/8809574817,20,C
+Island Realty,estate_agent,,,,,,25.7622898,-80.1444626,node/12409772929,20,C

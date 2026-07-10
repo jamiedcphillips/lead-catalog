@@ -1,0 +1,13 @@
+slug,city,niche,leads,contactable,tier_a,price_usd,csv_path
+nyc-restaurants,"New York, NY",restaurant,117,80,59,99,inventory\nyc-restaurants\leads.csv
+la-salons,"Los Angeles, CA",hair salon,104,37,21,99,inventory\la-salons\leads.csv
+chicago-gyms,"Chicago, IL",gym,104,66,31,99,inventory\chicago-gyms\leads.csv
+london-restaurants,"London, UK",restaurant,118,64,38,99,inventory\london-restaurants\leads.csv
+toronto-dentists,"Toronto, Canada",dentist,113,63,26,99,inventory\toronto-dentists\leads.csv
+miami-realestate,"Miami, FL",real estate,14,6,6,99,inventory\miami-realestate\leads.csv
+seattle-cafes,"Seattle, WA",cafe,118,94,49,99,inventory\seattle-cafes\leads.csv
+denver-auto,"Denver, CO",auto repair,104,45,32,99,inventory\denver-auto\leads.csv
+sf-lawyers,"San Francisco, CA",lawyer,47,32,25,99,inventory\sf-lawyers\leads.csv
+berlin-restaurants,"Berlin, Germany",restaurant,119,91,70,99,inventory\berlin-restaurants\leads.csv
+austin-salons,"Austin, TX",hair salon,112,73,52,99,inventory\austin-salons\leads.csv
+manchester-rests,"Manchester, UK",restaurant,119,54,14,99,inventory\manchester-rests\leads.csv

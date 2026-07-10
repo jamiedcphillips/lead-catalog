@@ -1,0 +1,22 @@
+PIKACHU LEAD ENGINE — RUN REPORT
+Generated: 2026-07-10T23:48:42.710703+00:00
+City : Miami, FL
+Niche: real estate
+
+Total usable leads : 14
+With contact info  : 6 (42%)
+Tier A (hot/ready) : 6
+Tier B             : 0
+Tier C (cold)      : 8
+
+TOP 10 TARGETS:
+  [A]  80  HB Roswell Realty  | +1-305-725-0566 | https://www.condoblackbook.com/
+  [A]  80  Treasures On the Bay  | +1-305-866-4230 | https://www.treasuresonthebay.com/treasures-on-the-bay-north-bay-village-fl/
+  [A]  80  Concept International Realty, Inc.  | +1-786-329-5690 | https://cirmiami.com/
+  [A]  80  Coast2Coast Land Inc  | +1-833-854-1700 | https://goodbyeland.com
+  [A]  80  Flat Fee Florida Realty  | +1-786-295-1410 | https://www.flatfeefloridarealty.com/
+  [A]  80  Prime Land Buyers  | +1-786-250-1103 | https://www.primelandbuyers.com/
+  [C]  30  Central Commercial Real Estate  | - | -
+  [C]  30  Berkshire Hathaway HomeServices  | - | -
+  [C]  30  Leasing Office - District West Gables  | - | -
+  [C]  30  E11EVEN Residences Sales Gallery  | - | -

@@ -1,0 +1,113 @@
+name,category,phone,email,website,addr,opening_hours,lat,lon,osm_id,score,tier
+Plume Salon,hairdresser,+1-512-501-1334,plumesalonatx@gmail.com,https://plumesalonatx.com,"5212, Avenue F, Austin, 78751","""By appointment""",30.3173618,-97.721549,node/3855741555,100,A
+Keith Kristofer Salon,hairdresser,+1-512-233-1910,mail@keithkristofer.com,https://www.keithkristofer.com/,"2785, Bee Caves Road, Austin, 78746","Mo,Su off; Tu,Th 09:00-20:00; We,Fr 09:00-19:00; Sa 09:00-18:00",30.2702488,-97.7885536,node/6643996881,100,A
+Silkcut Hair Salon,hairdresser,+1-512-835-8600,info@silkcuthairsalon.com,https://chinatownaustin.com/portfolio/silk-cut-hair-salon/,"10901, North Lamar Boulevard, Austin, 78753",Mo-Fr 09:30-19:30; Sa 09:00-19:00; Su 11:30-17:30,30.3790053,-97.6867903,node/8612211034,100,A
+South Austin Barber Shop,hairdresser,+1-512-767-3245,sabarbershop@gmail.com,https://www.southaustinbarbershop.com/,"West Stassney Lane, Austin, 78745","Mo-Fr 09:00-19:00, Sa 09:00-17:00",30.2077145,-97.7810866,node/10312971672,100,A
+Floyd's 99 Barbershop,hairdresser,+1-512-338-8866,,https://www.floydsbarbershop.com/mopac/,"10515, North Mopac Expressway, Austin, 78759",Mo-Fr 09:00-20:00; Sa 09:00-19:00; Su 11:00-18:00,30.3918392,-97.7316722,node/1257587362,80,A
+Studio Cuts,hairdresser,+1-512-420-8410,,https://studio-cuts-hair-salon.business.site/,"911, West Anderson Lane, Austin, 78757",Mo 10:00-16:00; Tu-Sa 10:00-18:00,30.348133,-97.714839,node/2621843135,80,A
+Hair by Us,hairdresser,+1-512-258-2912,,https://www.hairbyustx.com/,"8650, Spicewood Springs Road, Austin, 78759",Tu-Sa 09:00-18:00,30.433198,-97.7717338,node/2734741557,80,A
+Supercuts,hairdresser,+1-512-407-9223,,https://www.supercuts.com/locations/tx/austin/hancock-shopping-center-haircuts-81621.html,"1000, East 41st Street, Austin, 78751",Mo-Sa 09:00-18:00; Su 12:00-17:00,30.2997689,-97.7212159,node/2920762439,80,A
+Jackson Barbershop,hairdresser,+1-512-520-5800,,https://www.facebook.com/pages/Jackson-Barbershop/471447359711055,"3118, Manor Road, Austin, 78723",Mo-Sa 09:00-19:00; Su 10:00-17:00,30.286727,-97.704751,node/3849583002,80,A
+Creative Cuts,hairdresser,+1-512-918-0062,,http://www.creativecuts.net/,"11066, Pecan Park Boulevard, Cedar Park, 78613",Mo-Fr 10:00-19:00; Sa 09:00-18:00; Su 11:00-17:00,30.470439,-97.801425,node/3852409514,80,A
+Deseo Salon,hairdresser,+1-512-551-2929,,https://deseosalon.com/,"830, West 3rd Street, Austin, 78703",,30.268413,-97.7532437,node/3857696606,80,A
+Tsunami Salon,hairdresser,+1-512-320-0050,,http://tsunamisalon.com/,"830, West 3rd Street, Austin, 78703",,30.2684609,-97.7533812,node/3857696612,80,A
+Birds Barbershop,hairdresser,+1-512-610-7600,,https://birdsbarbershop.com/location/austin-rock-rose/,"11420, Rock Rose, 78758",,30.4006739,-97.7231279,node/4294415008,80,A
+Great Clips,hairdresser,+1-512-899-8188,,https://salons.greatclips.com/us/tx/austin/4477-s-lamar-blvd,"4477, South Lamar Boulevard, Austin, 78745",Mo-Fr 09:00-20:00; Sa 09:00-19:00; Su 10:00-18:00,30.2305222,-97.7989706,node/5771447959,80,A
+Austin Haircut Co.,hairdresser,+1-512-892-3485,,https://austinhaircut.co/,"5400, Brodie Lane, Austin, 78745",Mo-Su 09:00-19:00,30.2318246,-97.8210283,node/6315342740,80,A
+Supercuts,hairdresser,+1-512-458-4144,,https://www.supercuts.com/locations/tx/austin/allandale-village-haircuts-8797.html,"5730, Burnet Road, Austin, 78756",Mo-Fr 09:00-19:00; Sa 09:00-18:00; Su 11:00-17:00,30.3333825,-97.7407947,node/6334155385,80,A
+Great Clips,hairdresser,+1-512-394-5883,,https://salons.greatclips.com/us/tx/austin/1000-e-41st-st,"1000, East 41st Street, Austin, 78751",Mo-Fr 10:00-19:00; Sa 09:00-18:00; Su 10:00-18:00,30.298528,-97.7189613,node/6455925467,80,A
+Jodie's Coiffures,hairdresser,+1-512-478-0587,,https://www.facebook.com/JodiesCoiffures/,"2826, Rio Grande Street, Austin, 78705",,30.2955995,-97.7441504,node/8121425315,80,A
+Janet St. Paul Studio for Hair and Beauty,hairdresser,+1-512-474-5000,,https://janetstpaul.com/,"110, San Antonio Street",,30.2656871,-97.7495546,node/8178233809,80,A
+Salon Vela,hairdresser,+1-512-452-8352,,https://salonvela.com/,"3202, West Anderson Lane, Austin, 78757",Tu 14:00-20:00; We-Su 08:00-20:00,30.3621481,-97.7413961,node/8282179041,80,A
+Zig Zag Salon,hairdresser,+1-512-467-9774,,http://www.zigzagsalon.com/,"8312, Burnet Road, Austin, 78757",Tu-We 10:00-18:00; Th-Fr 10:00-21:00; Sa 10:00-17:00,30.3639327,-97.7295349,node/8285639162,80,A
+Crestview Barber Shop,hairdresser,+1-512-451-2887,,https://crestviewbarbershop.com/,"7113, Woodrow Avenue, Austin, 78757",Tu 10:00-17:30; We 11:00-18:30; Th 10:00-17:30; Fr 10:00-17:30; Sa 09:00-15:00,30.3428277,-97.7254445,node/8301648733,80,A
+Supercuts,hairdresser,+1-512-252-9041,,https://www.supercuts.com/locations/tx/austin/shops-at-tech-ridge-haircuts-80412.html,"12901, North Interstate 35, Austin, 78753",Mo-Fr 09:00-20:00; Sa 09:00-19:00; Su 11:00-17:00,30.4161656,-97.6719921,node/8319951579,80,A
+Great Clips,hairdresser,+1-512-833-6536,,https://salons.greatclips.com/us/tx/austin/13000-n-ih-35,"13000, North Interstate 35, Austin, 78753",Mo-Fr 10:00-19:00; Sa 09:00-18:00; Su 10:00-18:00,30.411211,-97.6760259,node/8326152378,80,A
+Emylin Hair Salon,hairdresser,+1-512-822-9680,,https://emylinhairsalon.com/,"1200, Kramer Lane, Austin, 78758",Mo-Sa 10:00-19:00; Su 10:00-18:00,30.3829953,-97.6943873,node/8336386481,80,A
+Great Clips,hairdresser,+1-512-480-0605,,https://salons.greatclips.com/us/tx/austin/1801-e-51st-st,"1801, East 51st Street, Austin, 78723",Mo-Fr 08:30-19:30; Sa 09:00-18:00; Su 10:00-18:00,30.3015455,-97.6995598,node/8373507403,80,A
+Supercuts,hairdresser,+1-512-255-5881,,https://www.supercuts.com/locations/tx/austin/parmer-crossing-haircuts-8795.html,"2500, West Parmer Lane, Austin, 78727",Mo-Sa 09:00-18:00; Su 12:00-17:00,30.4220426,-97.7023548,node/8397911135,80,A
+Supercuts,hairdresser,+1-512-385-4972,,https://www.supercuts.com/locations/tx/austin/parke-green-haircuts-8522.html,"4410, East Riverside Drive, Austin, 78741",,30.2336376,-97.7211292,node/8436308407,80,A
+Modesty Hair Studio,hairdresser,+1-512-628-0750,,https://www.modestyhairstudio.com/,"1200, East 11th Street, Austin, 78702",,30.2687254,-97.7275438,node/8492216679,80,A
+Snip-its Haircuts for Kids,hairdresser,+1-737-757-0049,,https://local.snipits.com/round-rock-tx,"2711, La Frontera Boulevard, Round Rock, 78681",Mo-Fr 10:00-18:00; Sa 09:00-17:00; Su 10:00-17:00,30.4804298,-97.6841167,node/8493428328,80,A
+Cost Cutters,hairdresser,+1-512-244-2111,,https://www.costcutters.com/locations/tx/round-rock/cost-cutters-haircuts-17219.html,"110, North Interstate 35, Round Rock, 78681",Mo-Sa 09:00-18:00,30.5081385,-97.6876563,node/8501211315,80,A
+America Cuts and Nails,hairdresser,+1-512-238-6494,,https://www.facebook.com/pages/category/Barber-Shop/America-Cuts-Nails-481267811945249/,"602, E McNeil Road, Round Rock, 78681",Mo-Su 09:00-20:00,30.4998447,-97.6862151,node/8502304377,80,A
+Cost Cutters,hairdresser,+1-512-687-0429,,https://www.costcutters.com/locations/tx/austin/the-plaza-at-avery-ranch-haircuts-17201.html,"14900, Avery Ranch Boulevard, Austin, 78717",Mo-Sa 09:00-18:00; Su 11:00-17:00,30.498786,-97.7773251,node/8505618905,80,A
+Great Clips,hairdresser,+1-512-218-0030,,https://salons.greatclips.com/us/tx/austin/10621-w-parmer-ln,"10621, West Parmer Lane, Austin, 78717",,30.499515,-97.7770159,node/8505725307,80,A
+Finley's Barbershop Avery Ranch,hairdresser,+1-512-401-3689,,https://finleysbarbershop.com/,"10526, West Parmer Lane, Austin, 78717",Mo-Fr 09:00-20:00; Sa 09:00-17:00; Su 12:00-18:00,30.497289,-97.7734964,node/8507925312,80,A
+Great Clips,hairdresser,+1-512-331-0412,,https://salons.greatclips.com/us/tx/austin/14028-n-us-183,"14028, 183A Toll Road, Cedar Park, 78717",Mo-Fr 09:00-20:00; Sa 09:00-19:00; Su 10:00-18:00,30.476363,-97.8046447,node/8515697160,80,A
+Sharkey's Cuts for Kids,hairdresser,+1-512-257-1957,,https://www.sharkeyscutsforkidscedarpark.com/book1599514503076,"11066, Pecan Park Boulevard, Cedar Park, 78613",,30.4706676,-97.8013929,node/8526296315,80,A
+Sport Clips,hairdresser,+1-512-918-8756,,https://haircutmenlakelineaustintx.com/,"11301, Lakeline Boulevard, Austin, 78717",Mo-Fr 10:00-18:00; Sa 08:00-18:00; Su 10:00-17:00,30.477994,-97.8002352,node/8534849708,80,A
+The Beauty Bar Salon,hairdresser,+1-512-826-6472,,https://facebook.com/TheBeautyBarSalonCedarPark/,"2407, South Bell Boulevard, Cedar Park, 78613",,30.4814636,-97.8052586,node/8539432805,80,A
+MAX Line,hairdresser,+1-512-490-0909,,https://chinatownaustin.com/portfolio/max-line-beauty-salon/,"10901, North Lamar Boulevard, Austin, 78753",Mo-Su 10:00-19:00,30.3787316,-97.6862725,node/8612419141,80,A
+Kelly's Hair Studio,hairdresser,+1-512-873-8888,,https://chinatownaustin.com/portfolio/kellys-hair-studio/,"10901, North Lamar Boulevard, Austin, 78753",Mo-Su 09:00-18:00,30.3774834,-97.6865659,node/8612782517,80,A
+Sport Clips,hairdresser,+1-512-218-4228,,https://haircutmenroundrocktx.com/,"2000, South Interstate 35, Round Rock, 78681",Mo-Fr 10:00-18:00; Sa 08:00-18:00; Su 10:00-17:00,30.4904372,-97.6790608,node/9139971185,80,A
+Great Clips,hairdresser,+1-512-899-3105,,https://salons.greatclips.com/us/tx/austin/4404-w-william-cannon-dr,"4404, West William Cannon Drive, Austin, 78749",,30.2238271,-97.8392398,node/9231041276,80,A
+Great Clips,hairdresser,+1-512-288-2444,,https://salons.greatclips.com/us/tx/austin/9600-escarpment-blvd,"9600 F, Escarpment Blvd, Austin, 78749","Mo-Fr 09:00-21:00, Sa-Su 09:00-18:00",30.2027089,-97.8788391,node/10231030325,80,A
+Apotheca Salon & Barbershop,hairdresser,+1-737-336-0136,,https://www.apothecaatx.com/,"110, Jacob Fontaine Lane, Austin, 78752",,30.3268909,-97.7149352,node/10253623574,80,A
+Maximum FX Salon,hairdresser,+1-512-637-0888,,https://www.maximumfx.com,"9600 H, Escarpment Boulevard, Austin, 78749",Mo 09:00-18:00; Tu-Fr 08:00-21:00; Sa 09:00-18:00; Su off,30.2038901,-97.8791948,node/10292354426,80,A
+Ārdeō Color Studio,hairdresser,+1-512-551-3958,,https://www.ardeocolorstudio.com/,"1621, East 6th Street, Austin, 78702",,30.2626483,-97.725738,node/10295433254,80,A
+The Collective ATX Salon,hairdresser,+1-512-712-4999,,https://www.thecollectiveatx.com/,"1100, South Lamar Boulevard, Austin, 78704",,30.2558949,-97.7626515,node/10563618406,80,A
+Finley's Barbershop,hairdresser,+1-512-401-3689,,https://finleysbarbershop.com/,"1100, South Lamar Boulevard, Austin, 78704",Mo-Fr 09:00-20:00; Sa 09:00-17:00; Su 12:00-18:00,30.2550657,-97.7623148,node/10563623213,80,A
+Rhema Salon & Spa,hairdresser,+1-512-779-3420,rhemasalonspa@gmail.com,,"2013, Wells Branch Parkway, Austin, 78728",We-Fr 10:00-18:30; Sa 07:30-15:30,30.4351027,-97.683119,node/8317007846,75,A
+Blonde Faith Salon,hairdresser,,blondefaithappointments@gmail.com,https://www.blondefaithsalon.com/,"10526, West Parmer Lane, Austin, 78717",Mo-Sa 09:00-21:00,30.4984303,-97.7734726,node/8508199347,75,A
+Dry Society Styling Lounge,hairdresser,+1-512-906-0759,,https://www.drysocietystylinglounge.com/,,,30.3907146,-97.7225792,node/8185748762,70,A
+Austin Haircut Company,hairdresser,+1-512-340-9288,,,"4815, W Braker Ln, Austin, 78759",Mo-Su 09:00-19:00,30.3999206,-97.7481906,node/1249568015,55,B
+Cut Loose Hair Salon,hairdresser,,,http://www.cutlooseaustin.com/,"612 B, West 34th Street, 78705",,30.3009582,-97.7400968,node/1669910144,55,B
+Kingdom barbershop,hairdresser,+1-737-400-8767,,,"12400, North Interstate 35, Austin, 78753",Mo-Fr 10:00-20:00; Sa 10:00-18:00,30.4042646,-97.6760185,node/2663954885,55,B
+Zig Zag Salon,hairdresser,,,http://zigzagsalon.com/,"3202 Ste A, Guadalupe Street, Austin, 78705",,30.2993758,-97.7407578,node/3475552330,55,B
+DC Haircuts,hairdresser,+1-512-490-1684,,,"1212, West Parmer Lane, Austin, 78753",We 10:00-18:00; Th 11:00-18:00; Fr-Mo 10:00-18:00,30.4090869,-97.6801591,node/5400156522,55,B
+Roffler School of Hair Design,hairdresser,+1-512-458-2620,,,"5339, Burnet Rd, Austin, 78756",Mo-Sa 08:00-17:00; PH closed,30.3269997,-97.7394028,node/6564835750,55,B
+The Touch Salon,hairdresser,+1-512-917-7128,,,"8650, Spicewood Springs Road, Austin, 78759",,30.4320668,-97.7711666,node/6978683117,55,B
+Salon Republic,hairdresser,,,https://salonrepublic.com/,"13343, US Highway 183 North, Austin, 78750",,30.4458338,-97.7855793,node/7108322927,55,B
+Great Clips,hairdresser,+1-512-719-3196,,,"12407, North MoPac Expressway, Austin, 78758",Mo-Fr 09:00-21:00; Sa 09:00-18:00; Su 10:00-18:00,30.4172988,-97.7042275,node/7287247422,55,B
+Latitude ATX Men's Grooming,hairdresser,+1-512-383-5226,,,"8701, West Parmer Lane",Tu-Th 10:00-19:00; Sa 09:00-13:00,30.4678001,-97.7621994,node/7609450428,55,B
+Beauty By Rose Salon,hairdresser,+1-512-835-6642,,,"156008, Spring Hill Lane, Pflugerville, 78660",,30.4459507,-97.6515307,node/8282052276,55,B
+Empire Hair Co.,hairdresser,+1-512-565-4447,,,"2900, West Anderson Lane, Austin, 78757",Tu-Fr 10:00-18:00; Sa 10:00-15:00,30.3602633,-97.737226,node/8282328951,55,B
+Hair By Jose Salon,hairdresser,+1-512-454-1708,,,"8312, Burnet Road, Austin, 78757",Mo-Fr 10:30-19:00; Sa 10:00-16:00,30.3639426,-97.7295627,node/8285639166,55,B
+Crestview Beauty Salon,hairdresser,+1-512-453-1561,,,"7111, Woodrow Avenue, Austin, 78757",Tu 09:00-17:00; We 11:00-19:00; Th-Fr 09:00-17:00; Sa 09:00-15:00,30.3427775,-97.7254682,node/8301648734,55,B
+Fantastic Cuts,hairdresser,+1-512-252-1000,,,"2013, Wells Branch Parkway, Austin, 78728",Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 11:00-16:00,30.4352727,-97.68292,node/8317007840,55,B
+Express Cut 9,hairdresser,+1-512-251-8939,,,"2113, Wells Branch Parkway, Austin, 78728",Mo-Fr 10:00-19:00; Sa 10:00-18:00,30.436232,-97.6845201,node/8322907436,55,B
+Salon IVO,hairdresser,+1-512-836-6688,,,"11220, North Lamar Boulevard, Austin, 78753",Mo-Sa 09:00-19:00,30.3821189,-97.6876992,node/8336335009,55,B
+Kervin's Barber Shop,hairdresser,+1-512-453-2991,,,"3909, North Interstate 35, Austin, 78722",Tu-We 07:00-18:00; Th-Fr 07:00-19:00; Sa 07:00-16:00,30.2957424,-97.7173439,node/8363087457,55,B
+My Salon,hairdresser,+1-512-470-8277,,,"5025, Manor Road, Austin, 78723",Mo-Fr 10:00-21:00; Sa-Su 09:00-21:00,30.2975094,-97.6870138,node/8374005099,55,B
+Salon by LBS,hairdresser,+1-512-382-7446,,,"11066, Pecan Park Boulevard, Cedar Park, 78613",,30.4705007,-97.8009439,node/8526378237,55,B
+MC Hair Cuts,hairdresser,+1-512-719-1188,,,"2121, West Parmer Lane, Austin, 78727",,30.4153465,-97.6965637,node/9968734817,55,B
+Salon Bali,hairdresser,,,,"400, W. Slaughter Lane",,30.1835825,-97.848253,node/564528036,30,C
+T&S Nails,hairdresser,,,,"160, Brodie Lane",,30.1848883,-97.847472,node/564535940,30,C
+Jamila Salon & Spa,hairdresser,,,,Rockwood Ln,,30.3583703,-97.7382125,node/1233150920,30,C
+Great Clips,hairdresser,,,,"6301, West Parmer Lane, Austin, 78729",,30.4456017,-97.7440229,node/2663832707,30,C
+Charlie's Hair Styles,hairdresser,,,,"714, Brazos Street, Austin",,30.269119,-97.741082,node/2675168099,30,C
+Finley's Barber Shop,hairdresser,,,,"237, West 3rd Street, Austin, 78701",,30.2656713,-97.7458154,node/3245051658,30,C
+Salon Kimy's,hairdresser,,,,"9429, North Interstate Highway 35 Service Road, 78753",,30.358376,-97.686557,node/3877228880,30,C
+Luis Corner Barber Shop,hairdresser,,,,"6807, Guadalupe Street, Austin, 78752",,30.3344026,-97.7164224,node/3987028198,30,C
+Austin's Finest Barber Shop,hairdresser,,,,"5700, Manchaca Road, Austin, 78745",,30.2146977,-97.7998201,node/5771772954,30,C
+Birds Barbershop,hairdresser,,,,6800,,30.3440886,-97.7385612,node/6634279007,30,C
+Blue Door Salon,hairdresser,,,,"11905, Bee Caves Road, Bee Cave, 78738",We-Sa 10:00-18:00,30.3076223,-97.9242284,node/6893273540,30,C
+Little Sister Salon / I Love You Pink,hairdresser,,,,"3715, South 1st Street, Austin, 78704",Mo-Fr 10:00-18:00,30.2288094,-97.7677628,node/6896967695,30,C
+Ruiz Salon,hairdresser,,,,"211, Walter Seaholm Drive, Austin, 78701",,30.2673902,-97.7526443,node/8220261375,30,C
+JC Barber Shop,hairdresser,,,,"11800, North Lamar Boulevard, Austin, 78758",,30.3883725,-97.6840826,node/8616051609,30,C
+Drybar,hairdresser,,,,"202, Colorado Street, Austin, 78701",,30.2650247,-97.7455793,node/8858558304,30,C
+Roar,hairdresser,,,,"43, Rainey Street, Austin, 78701",,30.2562065,-97.7396048,node/8991620972,30,C
+Olde Soul Barbershop,hairdresser,,,,"4524, Mattie Street, Austin, 78723",,30.2980063,-97.7040406,node/10301491451,30,C
+Bird's Barber Shop,hairdresser,,,,,,30.2482222,-97.7714991,node/919339478,20,C
+Supercuts,hairdresser,,,,,,30.3943654,-97.743245,node/1231748015,20,C
+Kisma,hairdresser,,,,,,30.3944869,-97.7434973,node/1231748076,20,C
+Fadebox Barbershop,hairdresser,,,,,,30.3149067,-97.7353474,node/1236793086,20,C
+Style America,hairdresser,,,,,,30.3986965,-97.747521,node/1249568073,20,C
+Styles Hair Studios,hairdresser,,,,,,30.4076327,-97.7133275,node/1251977807,20,C
+Sport Clips,hairdresser,,,,,,30.3895991,-97.7333049,node/1257587548,20,C
+QNails,hairdresser,,,,,,30.4284831,-97.7604218,node/2432574120,20,C
+Jackee's Centerstage Hair Salon,hairdresser,,,,,,30.3511561,-97.7195188,node/2527535400,20,C
+TGF Haircutters,hairdresser,,,,,,30.4020096,-97.7465535,node/2530278186,20,C
+Samuel Rey Salon,hairdresser,,,,,,30.3595549,-97.7390798,node/2961537324,20,C
+Avenue,hairdresser,,,,,,30.2467268,-97.7509822,node/4093997756,20,C
+SmartStyle,hairdresser,,,,,,30.4698292,-97.807722,node/5339602860,20,C
+Finley's Barbar Shop,hairdresser,,,,,,30.2903581,-97.8266089,node/5465264414,20,C
+HP Hair Designs,hairdresser,,,,,,30.2731069,-97.7575314,node/6038247090,20,C
+Cost Cutters,hairdresser,,,,,,30.2338589,-97.7924116,node/6125375328,20,C
+Tex-Mex Beauty Salon,hairdresser,,,,,,30.3660726,-97.6973128,node/6415112246,20,C
+Bob's Barber Shop,hairdresser,,,,,,30.3658008,-97.696596,node/6415112268,20,C
+Tune Up The Manly Salon,hairdresser,,,,,,30.4451844,-97.7898537,node/6480898293,20,C
+Hair It Is,hairdresser,,,,,,30.408191,-97.7469245,node/8067353600,20,C
+Organics Salon,hairdresser,,,,,,30.4665739,-97.5994813,node/8487619882,20,C
+Take 5 Haircuts,hairdresser,,,,,,30.5157124,-97.8510684,node/9728490778,20,C

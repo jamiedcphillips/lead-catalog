@@ -1,0 +1,120 @@
+name,category,phone,email,website,addr,opening_hours,lat,lon,osm_id,score,tier
+Aida,restaurant,+49 30 318 06 750,aida-camillo@web.de,https://www.aida-restaurant.de/,"Knesebeckstraße, Berlin, 10623",Mo-Sa 11:30-21:00; Su 15:00-21:00,52.5068638,13.3228585,node/26735749,100,A
+Schlemmerküche,restaurant,+493043605808,info@schlemmerkueche.de,https://www.schlemmerkueche.de/,"49, Wittestraße, Berlin, 13509",Mo-Fr 11:30-13:30,52.5771153,13.3073153,node/78467656,100,A
+JOE'S Restaurant & Wirtshaus,restaurant,+49 30 262 10 20,info@joes-berlin.de,https://www.joes-berlin.de,"10, Theodor-Heuss-Platz, Berlin, 14052",10:00-24:00,52.509874,13.2708833,node/81362518,100,A
+Bocca di Bacco,restaurant,+49 30 20672828,info@boccadibacco.de,http://www.boccadibacco.de/,"167;168, Friedrichstraße, Berlin, 10117",Mo-Sa 12:00-24:00,52.5151119,13.3889084,node/86001794,100,A
+Maximilians,restaurant,+49 30 20450559,info@maximiliansrestaurant.de,https://www.maximilians-berlin.de/,"185-190, Friedrichstraße, Berlin, 10117",Mo-Su 11:30-23:30,52.5113441,13.3891811,node/87040391,100,A
+Der Alte Fritz,restaurant,+49 30 96200600,restaurant@der-alte-fritz.de,https://der-alte-fritz.eatbu.com/,"1, Panoramastraße, Berlin, 10178","PH,Mo-Su 12:00-22:00",52.5214304,13.4092065,node/89274703,100,A
+Shezan,restaurant,+49 30 24600950,info@shezanrestaurant.de,https://www.shezanrestaurant.de/,"13, Neue Roßstraße, Berlin, 10179",Mo-Su 11:30-23:30,52.512146,13.4081288,node/89275203,100,A
+Paris-Moskau,restaurant,+49 30 3942081,restaurant@paris-moskau.de,https://www.paris-moskau.de/,"141, Alt-Moabit, Berlin, 10557","Mo-Fr 12:00-15:00,18:00+, Sa 18:00+",52.5225899,13.3644784,node/137483925,100,A
+Herkules I,restaurant,+49 30 54396797,herkules-1@mail.de,https://www.herkules1.de/,"30, Oberfeldstraße, Berlin, 12683","Mo-Su,PH 12:00-24:00",52.5202629,13.5556526,node/203596116,100,A
+Schollenkrug,restaurant,+493094870300,info@tomasa.de,https://schollenkrug.com/,"77, Waidmannsluster Damm, Berlin, 13509",Mo-Su 09:00-23:00,52.6006677,13.3030043,node/205497468,100,A
+Coronita,restaurant,+49 3322 1215701,info@coronita-restaurant.com,https://coronita-restaurant.com/,"61, Bahnhofstraße, Falkensee, 14612",Mo-Th 12:00-23:00; Fr-Su 12:00+,52.5621555,13.093852,node/250500728,100,A
+Seepalast,restaurant,+49 30 76905555,info@seepalast.de,http://www.seepalast.de,"17, Fürstenwalder Allee, Berlin, 12589",12:00-22:30,52.4417119,13.6872536,node/251335826,100,A
+Blockhaus Nikolskoe,restaurant,+49 30 805 2914,info@blockhaus-nikolskoe.de,https://www.blockhaus-nikolskoe.de/,"15, Nikolskoer Weg, Berlin, 14109",Mo-Su 11:00-19:00,52.4244424,13.1163106,node/255052976,100,A
+Taverna Teloneio,restaurant,+49 30 84526667,info@teloneio.de,https://teloneio.de,"1, Möllentordamm, Berlin, 13597",Mo-Su 12:00-23:00; Jan 01 14:00-21:00; Dec 31 12:00-18:00,52.5399218,13.207419,node/259608175,100,A
+Weisser Elefant,restaurant,+493039896060,mail@weisser-elefant.de,https://www.weisser-elefant.de/,"1, Wegenerstraße, Berlin, 10713",Mo-Fr 11:00-17:00,52.4895627,13.3191979,node/260565389,100,A
+Schoenbrunn,restaurant,+4930453056525,reservierung@schoenbrunn.net,http://schoenbrunn.net,"1, Berlin, 10249","Apr-Sep Mo-Fr 12:00-22:00; Apr-Sep Sa,Su,PH 10:00-22:00; Oct-Mar We,Th 12:00-21:00; Oct-Mar Fr 12:00-22:00; Oct-Mar Sa 10:00-22:00; Oct-Mar Su,PH 12:00-21:00",52.528035,13.4339677,node/261606214,100,A
+Gaststätte zur S-Bahn,restaurant,+49 30 5627003,s.bahn.kaulsdorf@gmx.de,https://www.zur-s-bahn.de/,"1, Heinrich-Grüber-Straße, Berlin, 12621","Mo-Su,PH 12:00-22:00; Jan-Mar Mo off",52.5124404,13.5878692,node/263701477,100,A
+Gasthof zum Oberfeld,restaurant,+49 30 5689460,kontakt@zum-oberfeld.de,https://www.zum-oberfeld.de,"27, Zanderstraße, Berlin, 12621","Mo-Su,PH 12:00-22:00",52.5157169,13.5935903,node/263703385,100,A
+Hoa Rong,restaurant,+493043666683,info@hoa-rong.com,https://www.hoa-rong.com/,"25, Georgenstraße",Mo-Fr 12:00-23:00; Sa-Su 13:00-23:30,52.5197141,13.3877509,node/267851662,100,A
+Restaurant Louis,restaurant,+49 30 6810210,info@cafe-restaurant-louis.de,https://cafe-restaurant-louis.de/,"5, Richardplatz, Berlin, 12055",Tu-Su 12:30-22:30,52.4743381,13.4452803,node/269486925,100,A
+Trattoria Fidelia,restaurant,+493039809451,hichamhoteit@hotmail.de,https://pages.resmio.com/trattoria-fidelia/en,"390, Lüneburger Straße, Berlin, 10557",Mo-Sa 11:30-23:00,52.5194762,13.3556992,node/269675879,100,A
+Zollpackhof,restaurant,+49 30 33099720,mail@zollpackhof.de,https://zollpackhof.de/,"1, Elisabeth-Abegg-Straße, Berlin, 10557",Mo-Su 11:00-00:00,52.5212821,13.3668503,node/269676264,100,A
+Britzer Mühle,restaurant,+49 30 6041819,info@britzermuehle.de,https://www.britzermuehle.de,"130, Buckower Damm, Berlin, 12349",Mo-Su 09:00-23:00,52.4322035,13.4346212,node/269904662,100,A
+Schloss Britz,restaurant,+49 30 6097 5039,schlossbritz@estrel.com,http://www.schloss-britz-berlin.de/,"73, Alt-Britz, Berlin, 12359",We-Sa 11:30-22:00; Su 11:00-20:00,52.4468121,13.4377895,node/269905044,100,A
+Wirtshaus Zur Pfaueninsel,restaurant,+49 30 8052225,info@pfaueninsel.de,https://www.pfaueninsel.de/,"100, Pfaueninselchaussee, Berlin, 14109",We-Su 12:00-18:00,52.4283069,13.1223345,node/271936777,100,A
+Restaurant Freischwimmer,restaurant,+49 30 61074309,ahoi@freischwimmer-berlin.com,https://www.freischwimmer-berlin.com,"2, Vor dem Schlesischen Tor, Berlin, 10997",Mo-Fr 12:00+; Sa-Su 15:00+,52.4973483,13.4507972,node/272820430,100,A
+Schneeweiß,restaurant,+49 30 29049704,info@schneeweiss-berlin.de,https://www.schneeweiss-berlin.de/,"16, Simplonstraße, Berlin, 10245",Mo-Sa 17:00-24:00,52.5086453,13.4582032,node/278125054,100,A
+Chai Ji,restaurant,+49 30 55205071,info@chaiji.de,http://www.chaiji.de/,"30, Rigaer Straße, Berlin, 10247",Su-Th 12:00-23:00; Fr-Sa 12:00-24:00,52.516543,13.4635392,node/278874953,100,A
+Jōnetsu,restaurant,+493049084579,jonetsu2025@gmail.com,https://www.jōnetsu.de/,"10, Mainzer Straße, Berlin, 10247",We-Sa 15:00-22:00; Su 12:00-21:30; Mo 15:00-21:30,52.5131538,13.4620486,node/278874970,100,A
+Anjoy,restaurant,+49 30 54861357,dialog@anjoy-restaurant.de,https://www.anjoy-restaurant.de/,,"Mo-Sa, PH 12:00-23:30; Su 11:00-23:30",52.5361423,13.4205337,node/250588809,90,A
+Pagode,restaurant,+49 30 69001374,info@pagode-thaifood.de,https://pagode-thaifood.de/,,Mo-Su 12:00-23:00,52.4893112,13.3933939,node/278295467,90,A
+Madame Ngo,restaurant,+49 157 53604089,,https://madame-ngo.de/,"30, Kantstraße, Berlin, 10623","Mo-Sa 12:00-16:30, 18:00-22:00; Su 12:00-16:30, 18:00-21:30",52.5062119,13.3180811,node/26735759,80,A
+Cancún,restaurant,+493030111105,,https://www.cancun-restaurant.de/,"24, Kaiserdamm, Berlin, 14057",Mo-Su 11:00-03:00,52.5103223,13.2829535,node/35973391,80,A
+Haus der 100 Biere,restaurant,+49 30 25092901,,https://100biere.de/,"100, Kurfürstendamm, Berlin, 10709",Mo-Su 11:00-00:00,52.4983826,13.2969979,node/63253646,80,A
+Ristorante Salve,restaurant,+49 30 31809777,,https://www.ristorantesalveberlin.de/,"31, Damaschkestraße, Berlin, 10711",Mo-Su 16:00-22:00,52.5009791,13.2976442,node/63253660,80,A
+Dalmacija,restaurant,+49304134103,,https://restaurant-dalmacija.wixsite.com/restaurant-dalmacija,"2, Quäkerstraße, Berlin, 13403",Tu-Su 12:00-22:00,52.572519,13.3082697,node/78438027,80,A
+Taverna Athos,restaurant,+49 30 81487870,,https://www.taverna-athos-berlin.de,"2, Bundesplatz, Berlin, 10715",Mo-Su 12:00-23:00,52.4800304,13.3277157,node/79454844,80,A
+BLOCK HOUSE,restaurant,+49 30 3017091,,https://www.block-house.de/restaurants/berlin/theodor-heuss-platz/,"12, Theodor-Heuss-Platz, Berlin, 14052",Mo-Sa 12:00-23:00; Su 12:00-22:00,52.5096736,13.2707607,node/79808386,80,A
+Restaurant Borchardt,restaurant,+49 30 81886262,,https://www.borchardt-restaurant.de/,"47, Französische Straße, Berlin, 10117",11:30-24:00,52.5150034,13.3903882,node/86001798,80,A
+Lutter & Wegner,restaurant,+49 30 20 29 54 0,,https://www.l-w-berlin.de/,"56, Charlottenstraße, Berlin, 10117","Mo-Su,PH 12:00-24:00",52.5132123,13.3911782,node/86001825,80,A
+Beast Berlin,restaurant,+49 30 25817696,,https://beast-berlin.com/,"29, Karl-Liebknecht-Straße, Berlin, 10178",Mo-Su 17:00-01:00,52.52429,13.4118534,node/89274641,80,A
+Aapka,restaurant,+49 30 85077788,,https://www.aapka.de/restaurants/berlin-alexanderplatz/,"23, Karl-Liebknecht-Straße, Berlin, 10178",11:30+,52.5235991,13.4109696,node/89274696,80,A
+Mutter Hoppe,restaurant,+49 30 24720603,,https://www.mutterhoppe.de/,"21, Rathausstraße, Berlin, 10178",Mo-Sa 11:30-22:00+,52.5175872,13.4058989,node/89275135,80,A
+Julchen Hoppe,restaurant,+49 30 97005787,,https://julchen-hoppe.eatbu.com/?lang=de,"25, Rathausstraße, Berlin, 10178",Mo-Su 11:30-23:30,52.5172681,13.4050245,node/89275143,80,A
+Trattoria Monticchiello,restaurant,+49 30 36427699,,https://trattoria-monticchiello.com/,"70, Berliner Straße, Berlin, 13507",Mo off; Tu-Th 12:00-22:00; Fr-Su 15:00-22:00,52.5827216,13.2901148,node/89960246,80,A
+Mensa HU Oase Adlershof,restaurant,+49 30 93939 7760,,https://www.stw.berlin/mensen/mensa-hu-oase-adlershof.html,"25, Rudower Chaussee, Berlin, 12489",Mo-Fr 11:00-15:00,52.4293751,13.5301027,node/115546494,80,A
+Chalet Suisse,restaurant,+49 30 8326362,,https://chalet-suisse.de/,"5, Im Jagen, Berlin, 14195",Mo-Su 12:00+,52.461902,13.269189,node/170903356,80,A
+Jasper's,restaurant,+49 30 81798172,,https://jaspers-berlin.de/,"27, Anklamer Straße, Berlin, 10115","Tu-Sa 17:00-23:00, Su 12:00-20:00",52.536584,13.40069,node/171073634,80,A
+Yogi-Haus,restaurant,+49 30 7829223,,http://www.restaurant-yogihaus.de/,"54, Eisenacher Straße, Berlin, 10823","Mo-Th, Su 11:30-23:00; Fr,Sa 11:30-24:00",52.486278,13.3506678,node/254003168,80,A
+Floh,restaurant,+49 30 8929356,,http://www.restaurantfloh.de/,"4, Am Bahnhof Grunewald, Berlin, 14193",Tu-Su 12:00-18:00,52.4880029,13.2634284,node/254992619,80,A
+Lindenbräu,restaurant,+49 30 25751280,,https://www.bier-genuss.berlin/de/lindenbraeu-am-potsdamer-platz,"3-5, Bellevuestraße, Berlin, 10785",Mo-Su 11:30-01:30,52.5102921,13.3726675,node/260769037,80,A
+Ristorante a Mano,restaurant,+49 30 95598243,,https://www.amano-ristorante.de/,"2, Strausberger Platz, Berlin, 10243",Mo-Su 12:00-23:00,52.5193726,13.4275085,node/262462062,80,A
+Die Henne - Alt-Berliner Wirtshaus,restaurant,+49306147730,,https://www.henne-berlin.de,"25, Leuschnerdamm",Tu-Su 17:00-24:00,52.504153,13.4177503,node/267412672,80,A
+Machiavelli,restaurant,+49 3053157176,,http://www.machiavelli-berlin.de/,"1, Clayallee, Berlin, 14195",,52.4747998,13.2781793,node/268179512,80,A
+Andaz,restaurant,+49 30 43091421,,https://andazberlin.de/,"66, Waidmannsluster Damm, Berlin, 13509",Mo-Su 11:00-23:00,52.5993861,13.3011493,node/268484615,80,A
+Sida,restaurant,+49 30 7923670,,https://www.sidathai.de,"32, Ahornstraße, Berlin, 12163",Mo-Su 12:00-22:00,52.4605144,13.3231312,node/268500238,80,A
+Eiffel,restaurant,+49308911305,,http://www.eiffel-berlin.de/,"105, Kurfürstendamm, Berlin, 10711",Mo-Su 09:00-24:00,52.4979888,13.2944721,node/268977847,80,A
+Xantener Eck,restaurant,+49308839014,,http://www.das-xantener-eck.de/,"1, Xantener Straße, Berlin, 10707",,52.4988221,13.3076456,node/268998367,80,A
+Shaan,restaurant,+49 30 68089382,,https://shaan-richardplatz.de/,"20, Richardplatz, Berlin, 12055",Mo-Su 12:00-18:00+,52.4739548,13.4468535,node/269486924,80,A
+Da Ponte,restaurant,+49 30 98331150,,https://daponte-berlin.de/,"7, Helgoländer Ufer, Berlin, 10557",Tu-Su 16:00-23:00,52.5220908,13.3488231,node/269675644,80,A
+Schleusenkrug,restaurant,+49303139909,,http://www.schleusenkrug.de,"1, Müller-Breslau-Straße, Berlin, 10623",Mo-Su 11:00-23:00,52.5112754,13.335988,node/269712300,80,A
+Restaurant Angkor Wat,restaurant,+49 30 3933922,,https://www.angkorwatrestaurant.de/,"22, Paulstraße, Berlin, 10557","Tu-Fr 18:00-23:00, Sa,Su,PH 12:00-23:00; Mo off",52.5201925,13.3558888,node/271005164,80,A
+Trattoria Piazza Siciliana,restaurant,+49 30 23944046,,http://www.trattoria-piazza-siciliana.de,"46, Lindenthaler Allee, Berlin, 14163","Mo-Sa 17:00-24:00, Su,PH 12:00-24:00",52.430323,13.2303697,node/272446730,80,A
+Doree 65,restaurant,+49 30 91546566,,https://www.doree-berlin.de,"9, Torfstraße, Berlin, 13353",Mo-Su 12:00-24:00,52.5400018,13.3527311,node/276107001,80,A
+Restaurant Rhodos,restaurant,+49 30 67689577,,https://www.rhodos-berlin.de/,"9, Richterstraße, Berlin, 12526","Su-Th,PH 12:00-23:00, Fr,Sa 12:00-24:00",52.4113317,13.5730007,node/276344490,80,A
+Mühle Altlandsberg,restaurant,+49 33438 61307,,http://www.muehle-altlandsberg.de/,"40, An der Mühle, Altlandsberg, 15345",,52.5527793,13.6972202,node/277819244,80,A
+Alte Turnhalle Berlin,restaurant,+49 30 29364816,,https://www.dieturnhalle.de/,"6-9, Holteistraße, Berlin, 10245","May-Sep: Su-Th 10:00-00:00, Fr-Sa 09:00-01:00; Oct-Apr: Sa-Su 10:00-15:00; PH 10:00-15:00",52.5071989,13.4652987,node/278125892,80,A
+Märchenhaus,restaurant,+49 3303 505005,,https://www.dewalds-kaffeehaus.de/,,,52.6621305,13.2857739,node/77575733,70,A
+Bella Venezia,restaurant,+49 3322 215109,,http://www.bella-venezia-falkensee.de/,,Tu-Su 11:30-22:00; PH 11:30-22:00,52.5607348,13.0923708,node/250592084,70,A
+Unvernunft,restaurant,+49 30 333 30 02,,https://kulturhaus-spandau.de/index.php?option=com_content&task=view&id=37&Itemid=49,,Mo-Th 12:00-20:00; Fr 12:00-22:00,52.5355167,13.2020525,node/259607063,70,A
+Tibet Haus,restaurant,+49 30 6948948,,,"19, Zossener Straße, Berlin, 10961",12:00-24:00,52.4907103,13.3939814,node/30020303,55,B
+La Foresta (Schatulle),restaurant,+49 30 4513071,,,"Berlin, 13351","Tu-Fr 12:00-22:00, Sa,Su 10:00-22:00, PH 10:00-22:00",52.5542713,13.3311277,node/36310174,55,B
+Lindenwirtin,restaurant,+49 30 3027747,,,"28, Lindenallee, Berlin, 14050","Mo-Su,PH 15:00+",52.5106205,13.2716607,node/81362605,55,B
+Cancun,restaurant,,,https://cancun-potsdamerplatz.de/,"1, Anhalter Straße, Berlin, 10963","PH,Mo-Su 11:30-02:00",52.5044291,13.3827786,node/84644780,55,B
+Victor & Victoria,restaurant,+49 30 992115611,,,"59, Charlottenstraße, Berlin, 10117",,52.5124049,13.3913074,node/86001833,55,B
+Izumi Sushi Bar,restaurant,+49 30 20649938,,,"66, Kronenstraße, Berlin, 10117",Mo-Fr 11:00-23:00; Sa 12:00-23:00; Su 01:00-23:00,52.511292,13.3887116,node/87040394,55,B
+Carambar,restaurant,,,https://carambar.de,"1, Rathausstraße, Berlin, 10178","Mo-Su,PH 12:00-18:00+",52.5203514,13.4122196,node/89274833,55,B
+Théodor Brasserie,restaurant,,,https://www.theodorberlin.com,"45, Mommsenstraße, Berlin, 10629",Mo-Su 17:00-21:30,52.5033968,13.3082206,node/102247294,55,B
+I Due Forni,restaurant,+49 30 44017333,,,"12, Schönhauser Allee, Berlin, 10119",Mo-Su 12:00-24:00,52.5308311,13.412464,node/248651464,55,B
+Eden,restaurant,+49 30 84711058,,,"19, Rosenstraße, Berlin, 10178",Mo-Fr 12:00-23:00; Sa 13:00-23:00; Su 17:00-23:00,52.5219316,13.4047999,node/258497093,55,B
+Zum Grünau,restaurant,,,https://restaurant-zum-gruenau.de,"87, Kablower Weg, Berlin, 12526",Mo-Su 17:00-22:00,52.4029635,13.5856652,node/260866916,55,B
+Hangmee,restaurant,+493082717447,,,"108, Boxhagener Straße, Berlin, 10245",Su-Th 12:00-22:00; Fr-Sa 12:00-22:30,52.5129554,13.4576396,node/262943658,55,B
+La Posta Trattoria,restaurant,+49 30 70237645,,,"42, Weinmeisterhornweg, Berlin, 13595",,52.5093453,13.1811526,node/267245609,55,B
+Kante,restaurant,,,https://www.kante.berlin/,"64, Skalitzer Straße, Berlin, 10997",Mo-Su 18:00-00:00,52.5001321,13.4387908,node/272811395,55,B
+cielo di berlino,restaurant,+49 30 78001738,,,"31, Monumentenstraße, Berlin, 10829","Su 15:00-21:00; Mo,We-Sa 17:00-22:00",52.4881781,13.370321,node/274239322,55,B
+Bardolino,restaurant,+49307751014,,,"31, Wedellstraße, Berlin, 12249","Tu-Fr 16:00-22:00+, Sa,Su,PH 12:00-22:00+",52.4339798,13.3592072,node/276134994,55,B
+Osteria Nº 1,restaurant,,,https://www.osteria-uno.eu,"71, Kreuzbergstraße, Berlin, 10965",,52.489775,13.3832177,node/278280155,55,B
+Bootshaus,restaurant,+49 30 25561644,,,"21, Verlängerte Uferpromenade, Berlin, 14089","We-Sa 15:00-24:00+, Su 12:00-24:00+",52.4586339,13.1126606,node/278783472,55,B
+Restaurant Hasenheide,restaurant,,,https://www.wirtshaus-hasenheide.de/,,Mo-Su 09:00-24:00,52.4877929,13.4196583,node/258398258,45,B
+Frederick‘s,restaurant,,,https://fredericksberlin.com,,"Mo-Th 12:00-14:30,18:00-01:00, Fr 12:00-14:30,18:00-01:30, Sa 11:00-14:30,18:00-01:30",52.5098687,13.3741146,node/260769007,45,B
+Patatas,restaurant,,,https://patatasrestaurant.de,,Tu-Fr 16:00-22:00; Sa-Su 12:00-22:00,52.4262934,13.2092834,node/270921289,45,B
+Nam Thuân,restaurant,,,,"106, Pestalozzistraße, Berlin, 10625","Mo-Fr 11:00-22:00; Sa,PH 12:00-22:00",52.5073199,13.3207804,node/26735763,30,C
+La Rose,restaurant,,,,"19, Neue Kantstraße, Berlin, 14057",,52.5063184,13.2846256,node/29997724,30,C
+First Indian Restaurant,restaurant,,,,"72, Wundtstraße, Berlin, 14057","Mo-Th 11:00-23:00, Fr,Sa 11:00-24:00, Su 11:00-23:00",52.5068889,13.2839198,node/35966292,30,C
+Ach!NikO!Ach!,restaurant,,,,"97-98, Kurfürstendamm, Berlin, 10709",Mo-Su 12:00-24:00,52.4985867,13.2982491,node/63253652,30,C
+Pizzaria Tamara,restaurant,,,,"90, Zobeltitzstraße, Berlin, 13403",,52.5701303,13.3098188,node/79769672,30,C
+Heritage,restaurant,,,,"25, Französische Straße, Berlin, 10117",Mo-Su 06:30-23:00,52.514689,13.3909281,node/86001813,30,C
+Pula-Grill,restaurant,,,,"79, Auguste-Viktoria-Allee, Berlin, 13403",Mo-Su 11:30-23:00,52.5701846,13.3206599,node/136721344,30,C
+Strandlust,restaurant,,,,"3A, Seddinpromenade, Berlin, 12527",Tu-Su 12:00-dusk; Mo off,52.3762307,13.657224,node/150983614,30,C
+Maestral,restaurant,,,,"236, Eichborndamm, Berlin, 13437","""Für Veranstaltungen nach Vereinbarung""",52.5893726,13.3257329,node/175681796,30,C
+Mad Meals,restaurant,,,,"99, Knaackstraße, Berlin, 10435",,52.5406178,13.414039,node/249094437,30,C
+Factory Girl,restaurant,,,,"39, Rykestraße, Berlin, 10405",,52.5376526,13.4212143,node/250067344,30,C
+Bristol Grill,restaurant,,,,"27, Kurfürstendamm, Berlin, 10719",,52.5033238,13.3272963,node/254307082,30,C
+Le Faubourg,restaurant,,,,"41, Augsburger Straße, Berlin, 10789",,52.5026926,13.3318821,node/254307092,30,C
+Garcon,restaurant,,,,"30, Fechnerstraße, Berlin, 10717",10:00-01:00,52.4894921,13.3196727,node/260565390,30,C
+Ruyixuan Hotpot,restaurant,,,,"73, Frankfurter Allee, Berlin, 10247",,52.5152058,13.4687505,node/262359118,30,C
+Rüya Gemüse Kebab,restaurant,,,,"Berlin, 10585",Mo-Sa 11:00-23:00; Su 12:00-20:00,52.5137921,13.3170309,node/270190091,30,C
+Alter Krug,restaurant,,,,"52, Königin-Luise-Straße, Berlin, 14195",Mo-Sa 11:00-23:00; Su 10:00-23:00,52.4578483,13.2882349,node/277525547,30,C
+Mario,restaurant,,,,"10, Südwestkorso, Berlin, 12161",Mo-Su 12:00-24:00,52.4750769,13.3234069,node/277606109,30,C
+Simran,restaurant,,,,,,52.6622275,13.2851314,node/77561798,20,C
+Nikopolis,restaurant,,,,,,52.6625311,13.2851607,node/77561803,20,C
+Matzbach,restaurant,,,,,,52.5202106,13.4118079,node/89274854,20,C
+Azem,restaurant,,,,,,52.5180123,13.4071626,node/89275075,20,C
+Bier-Stub'n,restaurant,,,,,Mo-Su 17:00-18:00+,52.5723826,13.3594023,node/177484278,20,C
+Irmak Grillhaus,restaurant,,,,,,52.5674603,13.3627545,node/177484284,20,C
+Trattoria Gioachino,restaurant,,,,,"Mo-Fr 12:00-20:00; Sa,Su 13:00-20:00",52.4878837,13.2628406,node/254992627,20,C
+Fook Lam Mun,restaurant,,,,,,52.4206302,13.165528,node/255052973,20,C
+Pizza Pasta Gatow,restaurant,,,,,"PH,Mo-Su 11:00-23:00",52.5114588,13.1813993,node/267245397,20,C
+Vereinszimmer,restaurant,,,,,"Mo-Fr 08:00-20:00; Sa,Su 09:00-20:00",52.4900001,13.3825068,node/278280125,20,C

@@ -1,0 +1,22 @@
+PIKACHU LEAD ENGINE — RUN REPORT
+Generated: 2026-07-10T23:48:03.192481+00:00
+City : New York, NY
+Niche: restaurant
+
+Total usable leads : 117
+With contact info  : 80 (68%)
+Tier A (hot/ready) : 59
+Tier B             : 20
+Tier C (cold)      : 38
+
+TOP 10 TARGETS:
+  [A] 100  Little Alley  | +1-646-998-3976 | https://www.littlealley.nyc
+  [A] 100  Garden Café  | +1-212-544-9480 | https://gardencafeny.com/
+  [A] 100  Hard Rock Cafe  | +1 212-343-3355 | https://www.hardrockcafe.com/location/new-york/
+  [A] 100  Tick Tock Diner  | +1 212-268-8444 | https://www.ticktockdinerny.com
+  [A] 100  Leland  | +1-646-470-7008 | https://www.lelandbrooklyn.com/
+  [A] 100  The Hamilon Inn  | +1 201-839-5818 | https://www.hamiltoninnjc.com/
+  [A] 100  Carnegie Diner & Cafe  | +1-212-664-1001 | https://www.carnegiediner.com/location/carnegie-diner-central-park/
+  [A] 100  Pera  | +1 212-878-6301 | https://www.peranyc.com/
+  [A] 100  The Fox  | +1-212-500-6175 | https://thefoxharlem.com/
+  [A]  80  Court Street  | +1-201-795-4515 | https://www.courtstreet.com/

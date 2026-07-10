@@ -1,0 +1,22 @@
+PIKACHU LEAD ENGINE — RUN REPORT
+Generated: 2026-07-10T23:49:26.357871+00:00
+City : Manchester, UK
+Niche: restaurant
+
+Total usable leads : 119
+With contact info  : 54 (45%)
+Tier A (hot/ready) : 14
+Tier B             : 40
+Tier C (cold)      : 65
+
+TOP 10 TARGETS:
+  [A] 100  Armenian Taverna  | +44 161 834 9025 | https://www.armeniantaverna.co.uk/
+  [A] 100  Banana Tree  | +44 161 241 1087 | https://bananatree.co.uk/
+  [A]  80  Christie Fields  | +44 1612 495 005 | https://www.beefeater.co.uk/en-gb/locations/manchester/christie-fields
+  [A]  80  Peace Garden  | +44161 226 6990 | https://www.peacegarden-restaurant.com/
+  [A]  80  italiana  | +441618831652 | https://italianafiftyfive.co.uk/
+  [A]  80  CLUK  | +44 7398 346938 | https://www.thecluk.co.uk/
+  [A]  80  Turtle Bay  | +44 161 710 2470 | https://turtlebay.co.uk/
+  [A]  80  Albert's Shed  | +44 161 839 9818 | https://albertsshed.com/
+  [A]  80  Ban Di Bul  | +44 161 236 9733 | https://www.bandibul.co.uk/
+  [A]  80  Loona  | +44 161 302 2626 | https://www.loonaonline.co.uk/

@@ -1,0 +1,120 @@
+name,category,phone,email,website,addr,opening_hours,lat,lon,osm_id,score,tier
+Armenian Taverna,restaurant,+44 161 834 9025,contact@armeniantaverna.co.uk,https://www.armeniantaverna.co.uk/,"1-7, Princess Street, Manchester, M2 4DF",Mo-Th 12:00-23:00; Fr-Sa 12:00-00:00; Su 12:00-22:00,53.4801096,-2.2447869,node/258871622,100,A
+Banana Tree,restaurant,+44 161 241 1087,salford@bananatree.co.uk,https://bananatree.co.uk/,"The Quays, Salford, M50 3AG","Mo-Th,Su 12:00-22:00; Fr-Sa 12:00-23:00",53.470508,-2.2940381,node/1750118428,100,A
+Christie Fields,restaurant,+44 1612 495 005,,https://www.beefeater.co.uk/en-gb/locations/manchester/christie-fields,"Derwent Avenue, Manchester, M21 7QS","Mo-Fr 06:30-10:30,12:00-23:00; Sa,Su 07:00-11:00,12:00-22:30",53.4254821,-2.2574318,node/28889316,80,A
+Peace Garden,restaurant,+44161 226 6990,,https://www.peacegarden-restaurant.com/,"57, Booth Street West, Manchester, M15 6PQ","Su-Th 12:00-22:00; Fr,Sa 12:00-22:30",53.4671454,-2.2391457,node/249083228,80,A
+italiana,restaurant,+441618831652,,https://italianafiftyfive.co.uk/,"651a, Wilmslow Road, Manchester, M20 6QZ",Tu-Th 16:00-22:00; Fr-Su 12:00-22:00; Mo off,53.418668,-2.2315339,node/268980226,80,A
+CLUK,restaurant,+44 7398 346938,,https://www.thecluk.co.uk/,"44, Canal Street, Manchester, M1 3WD",,53.4767091,-2.2375862,node/529051894,80,A
+Turtle Bay,restaurant,+44 161 710 2470,,https://turtlebay.co.uk/,"The Quays, Salford, M50 3AG","Mo-Th,Su 10:00-22:30; Fr-Sa 10:00-23:30",53.4704525,-2.2942523,node/1116249157,80,A
+Albert's Shed,restaurant,+44 161 839 9818,,https://albertsshed.com/,"20, Castle Street, Manchester, M3 4LZ",,53.4742566,-2.2556096,node/1312802629,80,A
+Ban Di Bul,restaurant,+44 161 236 9733,,https://www.bandibul.co.uk/,"77, Princess Street, Manchester, M2 4EG",Mo-Sa 12:00-23:00,53.4788793,-2.2425024,node/1520847848,80,A
+Loona,restaurant,+44 161 302 2626,,https://www.loonaonline.co.uk/,"22c, Station Road, Cheadle, SK8 7AB",,53.3749952,-2.187647,node/1581329311,80,A
+My Thai,restaurant,+44 161 833 1016,,https://mythairestaurant.co.uk/manchester-john-dalton-street/,"11, St James Square, Manchester, M2 6DN",,53.4803233,-2.2454918,node/1600478937,80,A
+Harvester,restaurant,+44 161 877 3952,,https://www.harvester.co.uk/,"The Quays, Salford, M50 3AG",Mo-Su 09:00-21:00,53.4709152,-2.2940878,node/1750118429,80,A
+Char Steakhouse,restaurant,+44 1706 842773,,https://charnewhey.co.uk/,"14, Huddersfield Road, Rochdale, OL16 3QF",We-Fr 17:00-20:30; Sa 12:30-21:30; Su 13:00-19:00,53.6003561,-2.0974317,node/2117057243,80,A
+Pizza Hut,restaurant,+44 161 832 3339,,https://www.pizzahut.co.uk/restaurants/find/details/manchesterfort,"Manchester Fort Shopping Park, Manchester, M8 8EP",Mo-Th 11:30-22:00; Fr-Sa 11:30-22:30; Su 12:00-22:00,53.4981267,-2.2365101,node/2214746225,80,A
+Sai Spice,restaurant,+44 161 862 0123,,,"Mauldeth Road West, Manchester, M21 7SP",,53.4346515,-2.2647432,node/31257652,55,B
+Bellavista,restaurant,+44 1706 342479,,,"Wildhouse Lane, OL16 3JW",,53.6192474,-2.1113895,node/245454847,55,B
+Khandoker,restaurant,,,https://www.khandokerrestaurant.co.uk/,"812, Kingsway, Manchester, M20 5WY",,53.4088955,-2.220793,node/249231445,55,B
+Miller & Carter,restaurant,,,https://www.millerandcarter.co.uk/restaurants/north-west/millerandcartergreenmount#/,"Brandlesholme Road, Bury, BL8 4DS",Mo-Su 12:00-23:00,53.624864,-2.3376419,node/256400410,55,B
+Spice Tower,restaurant,,,https://www.spicetower.co.uk,"198, Marple Road, Offerton, SK2 5EU",,53.3954919,-2.1095325,node/279999392,55,B
+Las Iguanas,restaurant,,,https://www.iguanas.co.uk/restaurants/manchester-deansgate,"84, Deansgate, Manchester, M3 2ER",,53.4824695,-2.2471348,node/324673692,55,B
+Flat Iron Manchester,restaurant,,,https://flatironsteak.co.uk/restaurant/manchester,"200-204, Deansgate, Manchester, M3 3NN",We-Th 12:00-22:30; Fr-Sa 12:00-23:00; Su-Tu 12:00-22:00,53.4784534,-2.249691,node/324691503,55,B
+Red's True Barbecue,restaurant,,,https://truebarbecue.com/,"18-22, Lloyd Street, Manchester, M2 5WA",,53.4789629,-2.2463227,node/331414729,55,B
+Nando's,restaurant,,,https://www.nandos.co.uk/restaurants/manchester-spinningfields,"2, Hardman Street, Manchester, M3 3HF",,53.4791775,-2.2501179,node/331488417,55,B
+This & That,restaurant,,,https://thisandthatcafe.co.uk/,"3, Soap Street, Manchester, M4 1EW",Su-Th 11:30-20:00; Fr-Sa 11:30-21:00,53.4847055,-2.2381287,node/357208953,55,B
+Village Brasserie,restaurant,,,https://www.velvetmanchester.com/village-brasserie,"1, Canal Street, Manchester, M1 3HE",We 16:00-22:00; Th 12:00-22:00; Fr 10:00-22:00; Sa 10:00-23:00; Su 10:00-20:00,53.4780601,-2.2353133,node/529054551,55,B
+The Empire,restaurant,+44 161 748 1835,,,"Bowfell Road, Manchester",,53.4515675,-2.3664126,node/712713083,55,B
+Grand Kerala,restaurant,,,https://grandkeralamanchester.co.uk/,"43, Flixton Road",,53.4481654,-2.3574818,node/715907030,55,B
+Golden Bowl,restaurant,,,https://www.mygoldenbowl.co.uk/,"11, Hope Road, M33 3AB",We-Mo 16:30-23:00,53.4235752,-2.3184283,node/1264990403,55,B
+Vegetarian Asian Cuisine,restaurant,,,https://www.facebook.com/new.haylam,"Green Lane, M33 5PG",,53.4300272,-2.3422238,node/1455749004,55,B
+PizzaExpress,restaurant,,,https://www.pizzaexpress.com/poynton-park-lane,"41-43, Park Lane, SK12 1RD",,53.3489151,-2.1197277,node/1492074838,55,B
+Appayon,restaurant,,,apayinindianrestaurant.co.uk,"2, Chester Road, SK12 1QT",,53.3493859,-2.1227963,node/1492098391,55,B
+The Poynton Pakora,restaurant,,,https://poyntonpakora.com/,"9, London Road South, SK12 1JX",,53.34842,-2.1222215,node/1492103643,55,B
+Legh Arms,restaurant,,,https://www.tobycarvery.co.uk/restaurants/north-west/legharmsmacclesfield,"London Road, Macclesfield, SK10 4NA",,53.3209144,-2.1343503,node/1508824701,55,B
+Browns,restaurant,,,https://www.browns-restaurants.co.uk/locations/manchester/,"1, York Street, Manchester, M2 2AW",Mo-Th 09:00-23:00; Fr-Sa 09:00-24:00; Su 09:00-21:00,53.4811254,-2.2415681,node/1520847865,55,B
+Red Chili,restaurant,+44 161 2362888,,,"70, Portland Street, Manchester, M1 4GU",Su-Th 12:00-00:00; Fr-Sa 12:00-00:00,53.4780424,-2.2395299,node/1555224930,55,B
+Piccolino Caffe Grande,restaurant,,,http://www.piccolinorestaurants.co.uk/manchester.html,"8, Clarence Street, Manchester, M2 4DW",,53.4800037,-2.2444509,node/1600478960,55,B
+Copper Pot,restaurant,,,https://www.copperpot.com/,"Sandbrook Way, Rochdale, OL11 1RY",,53.6030379,-2.1648975,node/1658835682,55,B
+Kim's Kitchen,restaurant,,,https://kimskitchenmanchester.co.uk/,"49, Old Birley Street, Manchester, M15 5RF",,53.4653523,-2.248314,node/1691919284,55,B
+Australasia,restaurant,,,https://australasia.uk.com/,"1, The Avenue, Manchester, M3 3AP",,53.4800796,-2.2493992,node/1707458556,55,B
+The Itallian Job,restaurant,,,http://www.italianjoburmston.com/,"35 - 37, Station Road, M41 9JG",,53.4467558,-2.3527252,node/1848848993,55,B
+Carluccio's,restaurant,,,https://www.carluccios.com/restaurants/manchester-piccadilly/,"Piccadilly Station Approach, Manchester, M1 2PB",,53.477107,-2.2313945,node/1892251844,55,B
+El Rincon de Rafa - Rafa's Spanish Bar & Restaurant,restaurant,+44 161 839 8819,,,"Longworth Street, Manchester",,53.4779955,-2.2502944,node/1898357546,55,B
+Phanthong Thai,restaurant,,,https://www.phanthong.co.uk/,"Alderley Road, SK9 1PZ",,53.3202851,-2.2378457,node/1923962776,55,B
+PizzaExpress,restaurant,,,https://www.pizzaexpress.com/wilmslow-alderley-road,"26, Alderley Road, SK9 1PL",,53.3254252,-2.2337382,node/1970909951,55,B
+Istanbul Grill,restaurant,,,https://www.istanbulgrills.co.uk/,"458, Bury New Road, M25 1AX",,53.5326882,-2.2847244,node/2092713767,55,B
+Croma,restaurant,,,https://www.cromapizza.co.uk/,"Unit 1, Fairfax Road, M25 1AY",,53.5337447,-2.2848171,node/2092735668,55,B
+Panama Hatty’s Grill,restaurant,,,https://www.panama-hattys.co.uk/,"Unit 2, Fairfax Road, M25 1AY",,53.533645,-2.2847742,node/2092739833,55,B
+Ruchi,restaurant,+44 1706 521101,,,"69, Whitworth Road",,53.6243084,-2.1559459,node/2202055534,55,B
+The Heaton Park,restaurant,,,https://www.beefeater.co.uk/en-gb/locations/lancashire/heaton-park,,,53.5297663,-2.2456263,node/292160256,45,B
+PizzaExpress,restaurant,,,https://www.pizzaexpress.com/manchester-piccadilly-gardens,,,53.4805462,-2.2364237,node/523079901,45,B
+Shamnah,restaurant,+44 161 747 8055,,,,,53.4524489,-2.3915884,node/705975325,45,B
+Indian Curry Cottage,restaurant,+44 161 973 8199,,,,,53.4081926,-2.3454596,node/979882080,45,B
+The Boathouse,restaurant,,,https://www.theboathousesale.co.uk/,,,53.4315182,-2.3002572,node/1101625382,45,B
+Shiva Tandoori & Balti House,restaurant,+44 161 861 7455,,,,,53.4529055,-2.2862148,node/1278748217,45,B
+Dimitri's,restaurant,,,,"1-3, Campfield Avenue Arcade, Manchester, M3 4FH",,53.4761318,-2.2510278,node/249518315,30,C
+Spicy Mango,restaurant,,,,"575A, Ashton New Road, Manchester, M11 4EA",,53.4834043,-2.1877664,node/269256546,30,C
+Wumz Cuisine,restaurant,,,,"324, Manchester Road, Oldham, OL9 7ES",,53.5269949,-2.1364173,node/286960292,30,C
+Oriental Pearl,restaurant,,,,"271, Great Cheetham Street East, Salford, M7 4UF",,53.5031044,-2.2547869,node/307776258,30,C
+Buffet City,restaurant,,,,"111, Portland Street, Manchester, M1 6DN",,53.4769808,-2.2407899,node/308849933,30,C
+Topkapi Palace,restaurant,,,,"205, Deansgate, Manchester, M3 3NW",,53.4787806,-2.2491324,node/324660927,30,C
+Pizza Pilgrims,restaurant,,,,"105-107, Deansgate, Manchester, M3 2BQ",,53.4810356,-2.2476813,node/324663550,30,C
+Cosmo,restaurant,,,,"48, Deansgate, Manchester, M3 2FE",,53.4833586,-2.2465922,node/324670166,30,C
+PizzaExpress,restaurant,,,,"56, Peter Street, Manchester",,53.4777114,-2.2460967,node/346976936,30,C
+Don Giovanni's,restaurant,,,,"Oxford Street, Manchester",,53.4769182,-2.2434906,node/346984594,30,C
+Glasshouse,restaurant,,,,"70, Shudehill, Manchester, M4 4AF",,53.4856543,-2.2366962,node/357201437,30,C
+Sweet Mandarin,restaurant,,,,"19, Copperas Street, Manchester, M4 1HS",,53.4848012,-2.2363427,node/357286489,30,C
+Eastern Revive,restaurant,,,,"5-6, Warham Street, SK9 1BT",,53.3274342,-2.2285178,node/369116860,30,C
+19 Cafe Bar,restaurant,,,,"19, Lever Street, Manchester, M1 1BY",Mo-Fr 09:00-17:00; Sa 09:00-18:00; Su 10:00-17:00,53.4817641,-2.2352622,node/412839072,30,C
+Borage,restaurant,,,,"7 Vale View, Vicarage Lane, Altrincham, WA14 3BD",,53.3720606,-2.3608602,node/487809544,30,C
+Red Lantern,restaurant,,,,"16, Hawthorn Street","PH,Tu-Th,Su 16:30-21:30; Fr,Sa 16:30-22:30; Mo off",53.32482,-2.239111,node/618285345,30,C
+Nite Nite,restaurant,,,,"63, Chapel Lane","We,Th,Su,Mo 16:30-22:00; Fr,Sa 16:30-22:30; Tu off",53.3220073,-2.2442823,node/620911205,30,C
+Forts of India,restaurant,,,,"7, Radcliffe New Road, M45 7QX",,53.55346,-2.2977568,node/800138717,30,C
+Samsi,restaurant,,,,"36-38, Whitworth Street, Manchester, M1 3NR",,53.476127,-2.236495,node/972980709,30,C
+Turtle Bay,restaurant,,,,"31, Oxford Street, Manchester, M1 4BH",,53.4766181,-2.2426784,node/998382550,30,C
+The First Chinese Takeaway,restaurant,,,,"139, Glebelands Road, Sale, M33 6LP",,53.431518,-2.3293468,node/1012884101,30,C
+The Taste of Shinwari,restaurant,,,,"945, Stockport Road, Manchester, M19 3NP",,53.4419779,-2.1896528,node/1104503056,30,C
+Umami,restaurant,,,,"149-153, Oxford Road, Manchester, M1 7EE",,53.469953,-2.2366947,node/1181397080,30,C
+Han Dynasty,restaurant,,,,"61-63, Whitworth Street, Manchester, M1 3NY",,53.4756804,-2.2374078,node/1317584719,30,C
+One+,restaurant,,,,"42, Charles Street, Manchester, M1 7DB",,53.4739379,-2.2383845,node/1325521461,30,C
+The Social Trattoria,restaurant,,,,"13-15, Park Lane, SK12 1RD",,53.34906,-2.1208399,node/1492074893,30,C
+Beijing Restaurant,restaurant,,,,"47-49, Queensway, SK12 1JG",,53.3468317,-2.1241704,node/1492116738,30,C
+Thali,restaurant,,,,"61A, London Road South, SK12 1LA",,53.3467327,-2.1231696,node/1492116741,30,C
+Noodle Emoji,restaurant,,,,"Higher Cambridge Street, Manchester, M15 6AD",We-Mo 16:00-22:30,53.4673691,-2.2393687,node/1492120855,30,C
+Hard Rock Cafe,restaurant,,,,"27, Withy Grove, Manchester, M4 2BS",,53.4849349,-2.2415124,node/1492350794,30,C
+Bullgogi,restaurant,,,,"6A, Piccadilly Plaza, Manchester, M1 4AH","Mo-Fr 12:00-22:00; Sa 12:00-22:30; Su,PH 12:00-21:30",53.4807537,-2.2389182,node/1520847891,30,C
+Phetpailin Thai,restaurant,,,,"46, George Street, Manchester, M1 4HF","Tu 18:00-21:30; We-Sa 12:00-14:00,18:00-21:30; Su 12:00-14:00,17:00-20:30",53.4791147,-2.2402118,node/1933333310,30,C
+Barinda,restaurant,,,,"2-2A, Hawthorn Lane, SK9 1AA",,53.3278128,-2.2306065,node/1970909939,30,C
+Tai Wu,restaurant,,,,"81-97, Upper Brook Street, Manchester, M13 9TX",,53.4676334,-2.2296347,node/1981626006,30,C
+Last Monsoon,restaurant,,,,"54, King Street West, Stockport, SK3 0DT",,53.4070673,-2.1665989,node/1995630111,30,C
+Da Noi,restaurant,,,,"9-11, Old Market Place, Altrincham, WA14 4NP",,53.3889767,-2.3508083,node/2089205425,30,C
+Anatolian Grill,restaurant,,,,"459, Bury New Road, M25 1AF",,53.532626,-2.2852581,node/2092721305,30,C
+EastZEast,restaurant,,,,"30, Blackfriars Street, Salford, M3 5BQ",,53.4838884,-2.2482869,node/2205934364,30,C
+Live Seafood Ltd,restaurant,,,,,Mo-Su 10:00-20:00,53.4750481,-2.2089251,node/269272691,20,C
+Meghna,restaurant,,,,,,53.3651588,-2.1577281,node/294193344,20,C
+Eastern Pearl,restaurant,,,,,,53.4604508,-2.2104472,node/307520138,20,C
+Glamorous Chinese Restaurant,restaurant,,,,,,53.4869787,-2.22849,node/307753159,20,C
+Verve Grill,restaurant,,,,,,53.4653042,-2.0892813,node/385202602,20,C
+The Olive Press,restaurant,,,,,,53.4793147,-2.2487982,node/413517181,20,C
+"Altrincham, Railway Street / near The Downs;Canada Grill",restaurant,,,,,,53.3848713,-2.3519384,node/533838747,20,C
+Lam's Cottage,restaurant,,,,,,53.4566558,-2.3938691,node/705975358,20,C
+Red Chilli Qingdao,restaurant,,,,,,53.4254814,-2.3202607,node/760359386,20,C
+San Rocco,restaurant,,,,,,53.5145813,-2.2468906,node/909300413,20,C
+Eat Inn,restaurant,,,,,,53.4883536,-2.1107018,node/1044226737,20,C
+Lighthouse,restaurant,,,,,,53.4134688,-2.3087192,node/1266048975,20,C
+The Barnhouse,restaurant,,,,,,53.4189241,-2.1076479,node/1292999722,20,C
+The Stables,restaurant,,,,,,53.3819318,-2.4004079,node/1299462961,20,C
+The Fat Loaf,restaurant,,,,,,53.430531,-2.3425774,node/1307265432,20,C
+China Lounge,restaurant,,,,,,53.5485444,-2.2939385,node/1312999976,20,C
+Choice,restaurant,,,,,,53.4732714,-2.255609,node/1316628929,20,C
+Sanan,restaurant,,,,,,53.4559155,-2.1987802,node/1340398102,20,C
+Second Floor Restaurant,restaurant,,,,,,53.484226,-2.2445419,node/1359479839,20,C
+Lo Cantee,restaurant,,,,,"Mo-Su,PH 09:00-18:00",53.4249383,-2.2356502,node/1422928371,20,C
+Simply Thai,restaurant,,,,,,53.3673722,-2.113236,node/1491963974,20,C
+Oriental Flavour,restaurant,,,,,,53.3715988,-2.1406986,node/1493425412,20,C
+Al Fresco,restaurant,,,,,,53.3806488,-2.1229583,node/1493828279,20,C
+Gusto,restaurant,,,,,,53.3749278,-2.1869704,node/1581329324,20,C
+Essence,restaurant,,,,,,53.3967412,-2.3523189,node/1950524866,20,C
+Chans Take-away,restaurant,,,,,,53.6043977,-2.1468255,node/2116717144,20,C
+The Sheaf,restaurant,,,,,,53.6012606,-2.0884369,node/2117012347,20,C

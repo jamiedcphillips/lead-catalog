@@ -1,0 +1,22 @@
+PIKACHU LEAD ENGINE — RUN REPORT
+Generated: 2026-07-10T23:48:11.210839+00:00
+City : Los Angeles, CA
+Niche: hair salon
+
+Total usable leads : 104
+With contact info  : 37 (35%)
+Tier A (hot/ready) : 21
+Tier B             : 16
+Tier C (cold)      : 67
+
+TOP 10 TARGETS:
+  [A] 100  Barcode Barbershop  | +1-323-999-5549 | https://www.barcodebarbershop.com/
+  [A] 100  Koji Toyoda Salon  | +1-310-289-1104 | https://www.kojihair.com
+  [A] 100  Industriecutz  | +1-310-854-1373 | http://www.industriecutz.com
+  [A] 100  Vered Salon  | +1-310-659-3030 | https://www.veredsalon.com
+  [A] 100  Dr. Beard  | +1-323-848-9993 | https://www.drbeardhairsalon.com/
+  [A] 100  Mission Ten Eleven Salon  | +1 626-403-6652 | http://www.mission1011.com/
+  [A]  80  Felix Design Studio  | +1-310-265-9343 | https://felixdesignstudio.com/
+  [A]  80  The Player's Lounge  | +1-323-332-6809 | https://www.playersloungebarbershop.com
+  [A]  80  Headline Salon  | +1-818-222-2014 | https://theheadlinesalon.com/
+  [A]  80  Floyd's 99 Barbershop  | +1 310 399 4888 | https://www.floydsbarbershop.com/
